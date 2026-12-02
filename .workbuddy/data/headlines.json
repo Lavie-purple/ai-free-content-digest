@@ -84,5 +84,6 @@
   "082": "DeepSeek 网页与 App 上线单轮 Token 账单：两轮对话显示 0.000426 元，聊天仍免费",
   "083": "中国电信开源 Xing4.1-Preview：285B MoE、Apache-2.0、8192 张昇腾训练，权重已在 HF",
   "084": "智谱 AutoClaw 小红书分享活动：发一篇笔记领 10M Tokens（1,000 积分），7 天有效",
-  "085": "Google Antigravity 免费档按 11/30 条款执行：5 个模型缩到 1 个，只剩 Gemini 4 Hydrogen"
+  "085": "Google Antigravity 免费档按 11/30 条款执行：5 个模型缩到 1 个，只剩 Gemini 4 Hydrogen",
+  "086": "亚马逊在 re:Invent 放出首个开放权重模型 Ergo：1.1T 总参 / 55B 激活，MXFP4 626 GB 权重当天可下"
 }
