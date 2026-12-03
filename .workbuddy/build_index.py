@@ -64,7 +64,7 @@ def pit_range(text):
         if not cands:
             return "—"
         m = cands[-1]
-    nums = [int(x) for x in re.findall(r"(?m)^\s*(?:\*\*)?(\d{1,3})[\.、)]", m.group(1))]
+    nums = [int(x) for x in re.findall(r"(?m)^\s*(?:\*\*)?(\d{1,3})(?:\*\*)?\s*[\.、)）·]", m.group(1))]
     return "%d–%d" % (min(nums), max(nums)) if nums else "—"
 
 

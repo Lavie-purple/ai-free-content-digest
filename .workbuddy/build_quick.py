@@ -315,7 +315,9 @@ def check(rows):
         print("体检：额度类条目全部已覆盖（%d 条；另有 %d 条按规则不收）" % (len(rows), skipped))
         return 0
     print("体检：截止表里有 %d 条额度类条目没进速查表 ——" % len(miss))
-    for best, r in sorted(miss):
+    # 087 期修：只按相似度排序 —— 原写法 `sorted(miss)` 在 best 打平时会去比 dict，
+    # TypeError 直接崩，体检等于没跑。字典不可比，必须给 key。
+    for best, r in sorted(miss, key=lambda x: x[0]):
         print("  [%s] %.2f  %s" % (r["状态"], best, r["活动"][:84]))
     print("\n（另按规则跳过 %d 条：无免费层 / 促销价 / 改版公告 / 指南类）" % skipped)
     return 1
