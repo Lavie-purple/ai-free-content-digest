@@ -115,7 +115,8 @@ oss,Google DeepMind CellGemma（单细胞扰动预测）,Gemma 4 E4B · Apache-2
 oss,Ai2 DR Tulu 2（4B 深度研究智能体）,Qwen3.5-4B 基座 · Apache-2.0 · 卡上挂 web / science / finance 三个数据集｜0 下载 / 15 likes（created 11/30，不到 48 小时）,,,live,开放权重；DR-Anything 代码仓未核到，不写「框架已开源」
 oss,DeepSeek DeepInfer（昇腾生产级推理代码）,"27,310 星 · Apache-2.0 · 给的是线上跑数的实测（GitHub API 7,066 字节）｜created 10/16、pushed 12/2",,,live,代码开源；面向昇腾平台，不是通用推理框架
 api,Debian 推理门户（Scaleway + Inferact）,只给 DD / DM 的免费推理额度 · 月度配额 · 12/1 重启（Kimi-K3.1 / MiniMax-M3.1-Flash / DeepSeek-v4.1-flash-1017）,,,live,需 Salsa 登录 + DD/DM 身份；月度额度用完即停
-token,电信星辰 MaaS 领 10 亿 Token,10 亿 Token（Xing4.1-Preview）· 每账号限领一次 · 电脑端核销,2026-12-15,12/15 截止（聚合层逐字「到 12月15日」· 核实日 11/28）,live,聚合层口径，未回一手核；权重是 Apache-2.0，额度是另一件事
+token,电信星辰 MaaS 领 10 亿 Token,10 亿 Token（Xing4.1-Preview）· 每账号限领一次 · 电脑端核销,2026-12-15,12/15 截止（聚合层逐字「到 12月15日」· 核实日 12/04；本期补硅基流动第二渠道，同一日期）,live,聚合层口径，未回一手核；权重是 Apache-2.0，额度是另一件事
 token,微信小程序云开发送 10 亿 Token,10 亿 Token + 10 万张生图（生文 hy4-flash / hy4，限云开发内、需实名）,2026-12-31,活动到 12/31；hy4-preview 12/7 00:00 下线，换模型要在那之前（核实日 11/30）,live,聚合层口径，未回一手核；两个日期不是一回事
 oss,Lumine2 开放权重（实时键鼠 / 游戏 Agent）,"9.65B（Qwen3.5-9B 基座）· Apache-2.0 · 实时键鼠游戏 Agent · 配套数据集成套派生仓（EN / GGUF / MLX / W4A16）｜1,208 下载 / 231 赞（12/2 建仓当天）",,无结束日（权重已开放）,live,「实时」是训练目标、不是延迟承诺；LICENSE 是 Apache-2.0，可商用
 api,OpenRouter particle-ai/particle-1:free,"零价档 · 1,048,576 上下文（本期回归目录；同门付费档 particle-1 为 $0.07 / $0.50 每百万）",,未公布,live,注册
+oss,阿里 Qwen4-35B-A3B 开放权重（35B 总参 / 3B 激活 / 1M 上下文）,Apache-2.0 · 55 个文件 · 33 分片 · 权重当天可下,,无结束日（开放权重）,live,HF 直接下载，不需申请

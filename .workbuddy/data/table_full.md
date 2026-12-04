@@ -1528,3 +1528,10 @@
 | 🟢 **`OpenCode` 的 `Inkling 2 Small Free`（**062 期新登记 · `Thinking Machines` 第二代模型 · 权重**未放**、但**分发层免费** · 价格表三列 `Free` · **会留存数据且可能用于训练** · **十个地区不可用**）** | **无结束日（官方逐字 `free on OpenCode for a limited time`，未给具体日期）** | 🟢 **生效中。 （064 期）上游 `OpenRouter` 已上架 `thinkingmachines/inkling-2-small:free`（零价、`1M` 上下文、`17B` 激活 / `594B` 总参数、`11/9` 建条目）；`OpenCode` 侧 `inkling-2-small-free` 仍命中 `4` 次。 **`HF` 侧 `author=thinkingmachines` 仍 `6` 仓、无 `Inkling-2` —— 权重连续第 `4` 期未放。** [附录 064](details.html) |
 | 🟢 **`Google Antigravity` 个人免费档（**官方定价页逐字 `$0/month` · **本报告至今唯一一条「免费上限被官方写明」的额度**）** | **无结束日（长期免费档 · 官方未给任何活动期或截止日）** | 🟢 **生效中（官方定价页逐字）。 （064 期）定价页本期重新拿到：`200` / `142,552` 字节**（063 期是 `000`），`$0/month` / `Experience Antigravity without a subscription plan` / `Unlimited Tab completions` / `Unlimited Command requests` / `Basic weekly rate limits *` 逐字全在。 **官方就是不给数字**，本期不再追问。** [附录 064](details.html) |
 | 🟢 **`Thinking Machines` 的 `Inkling 2 Small` 免费档上架 `OpenRouter`（**`thinkingmachines/inkling-2-small:free` · 零价 · `1M` 上下文 · `17B` 激活 / `594B` 总参数 · 多模态 `text+image`**）** | **无结束日（`:free` 条目，官方未给下架日）** | 🟢 **生效中（064 期新登记 · 官方 `API` 目录一手）。 两条线要分开报**：**分发层到了** —— `OpenRouter` `461 → 465` 里新增该条、`pricing` 输入输出均为 `0`；**权重层没到** —— `HF` `author=thinkingmachines` 仍 `6` 仓（`Inkling` / `Inkling-Small` / 两个 `NVFP4` / 两个 `tokenizer`），**无 `Inkling-2`，连续第 `4` 期**。 **用得上、拿不走。** [附录 064](details.html) |
+
+## 088 期（2026-12-04）被裁原文
+
+> `lint_table --strict` 单行 > 200 字，以下两行状态列在表体里压缩，原文存此，逐字保留。
+
+- **OpenRouter 免费档**：🟢 **第 `2` 期 `468`（`0` 变化）：出 `1` 进 `1`；`:free` `12`、`prompt=0` `15`、`:batch` `90`（第 `3` 期）、`:tee` `4` 全部未动**。 **`minimax/minimax-m4` 进（`12/3 23:24` 北京、`1M`、`$0.8`/`$3.1`）、`tngtech/deepseek-r1t2-chimera` 出；但价目动了 `12` 条**（`ling-3.1-flash` 输入 `4×`、`sakana-namazu` `2×`、`ripple-65b` `2×`）—— **总量不变、价格变，两个维度分开记**。
+- **腾讯混元 `Hy4 flash` · `WorkBuddy` 限时免费**：（`AIHOT` 卡核实时点仍是 `12/3 01:09Z`，本期未刷新 —— 属于「没有新读数」，不是「读数变了」）。 三仓 `18,743` / `3,835` / `1,766`（`0` 变化）、`likes` `584` / `28` / `25`**；**官方页核不到：`workbuddy.tencent.com` 是 `17,671` 字节 `SPA` 壳、`workbuddy.ai` `20,229` 字节，九个关键词各 `0` 命中**（第五章第 `4` 条）。
