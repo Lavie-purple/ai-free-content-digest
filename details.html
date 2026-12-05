@@ -534,12 +534,15 @@ mark.hl.cur{background:var(--accent); color:#fff}
   .iconbtn{width:44px; height:44px; font-size:16px}
   .tb-tools{gap:6px}
   .search{
-    position:absolute; left:0; right:0; top:100%; z-index:35;
+    /* 089：手机端搜索条曾量到「盒宽 0 / 可用文本宽 −48px」——
+       原因是 position:absolute 锚在 .tb-tools 上（它的子元素全是绝对定位、宽度为 0）。
+       改用 fixed 贴住视口，宽度不再取决于任何祖先；input 补 box-sizing 收住内边距。 */
+    position:fixed; left:0; right:0; top:var(--tb-h); z-index:35;
     display:none; padding:10px var(--s3);
     background:var(--surface); border-bottom:1px solid var(--rule-2); box-shadow:var(--shadow);
   }
   body.search-open .search{display:flex}
-  .search input{width:100%; font-size:16px; padding:11px 14px 11px 34px; -webkit-appearance:none; appearance:none}
+  .search input{width:100%; box-sizing:border-box; font-size:16px; padding:11px 14px 11px 34px; -webkit-appearance:none; appearance:none}
   .search input:focus{width:100%}
   .search .si{left:calc(var(--s3) + 12px)}
   .search input:not(:placeholder-shown){padding-right:104px}
@@ -876,7 +879,7 @@ mark.hl.cur{background:var(--accent); color:#fff}
   <h1 class="mh-t">第四章表体明细附录</h1>
   <p class="mh-sub"></p>
   <div class="pubnote"><p><strong>这是什么</strong>：日报第四章表体在「瘦身」时被裁掉的长论证原文，<strong>逐字保存、不改写、不删条</strong>。</p></div>
-  <nav class="vs" aria-label="视图切换"><a class="vs-i vs-quick" href="quick.html"><span class="vs-k"><i aria-hidden="true">&#9889;</i>极速视图</span><span class="vs-d">121 条 · 一条一行</span></a><span class="vs-i vs-full is-on" aria-current="page"><span class="vs-k"><i aria-hidden="true">&#9678;</i>完整日报</span><span class="vs-d">第 001 期 · 十节</span></span><a class="vs-i vs-standing" href="standing.html"><span class="vs-k"><i aria-hidden="true">&#9776;</i>常驻总账</span><span class="vs-d">202 条 · 无截止日</span></a></nav>
+  <nav class="vs" aria-label="视图切换"><a class="vs-i vs-quick" href="quick.html"><span class="vs-k"><i aria-hidden="true">&#9889;</i>极速视图</span><span class="vs-d">123 条 · 一条一行</span></a><span class="vs-i vs-full is-on" aria-current="page"><span class="vs-k"><i aria-hidden="true">&#9678;</i>完整日报</span><span class="vs-d">第 001 期 · 十节</span></span><a class="vs-i vs-standing" href="standing.html"><span class="vs-k"><i aria-hidden="true">&#9776;</i>常驻总账</span><span class="vs-d">202 条 · 无截止日</span></a></nav>
 </header>
 
 <div class="shell">

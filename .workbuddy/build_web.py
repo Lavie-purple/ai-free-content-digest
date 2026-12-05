@@ -1261,12 +1261,15 @@ mark.hl.cur{background:var(--accent); color:#fff}
   .iconbtn{width:44px; height:44px; font-size:16px}
   .tb-tools{gap:6px}
   .search{
-    position:absolute; left:0; right:0; top:100%; z-index:35;
+    /* 089：手机端搜索条曾量到「盒宽 0 / 可用文本宽 −48px」——
+       原因是 position:absolute 锚在 .tb-tools 上（它的子元素全是绝对定位、宽度为 0）。
+       改用 fixed 贴住视口，宽度不再取决于任何祖先；input 补 box-sizing 收住内边距。 */
+    position:fixed; left:0; right:0; top:var(--tb-h); z-index:35;
     display:none; padding:10px var(--s3);
     background:var(--surface); border-bottom:1px solid var(--rule-2); box-shadow:var(--shadow);
   }
   body.search-open .search{display:flex}
-  .search input{width:100%; font-size:16px; padding:11px 14px 11px 34px; -webkit-appearance:none; appearance:none}
+  .search input{width:100%; box-sizing:border-box; font-size:16px; padding:11px 14px 11px 34px; -webkit-appearance:none; appearance:none}
   .search input:focus{width:100%}
   .search .si{left:calc(var(--s3) + 12px)}
   .search input:not(:placeholder-shown){padding-right:104px}
