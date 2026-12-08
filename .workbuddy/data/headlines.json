@@ -91,5 +91,6 @@
  "089": "面壁智能开源端侧模型 MiniCPM5-15B-A2.5B（Apache-2.0）：15B/2.5B，IMO 32/42、CMO 123/126 达双金牌",
  "090": "Qwen4 社区 GGUF 一天翻倍：unsloth 742 万下载，官方仓仍是 6.36 万",
  "091": "OpenRouter 免费池再少一条：ERNIE 5.5 Flash Preview 的免费端点下架，零价档 15→14",
- "092": "OpenRouter 目录 464→470：新增 6 条里 5 条是 :tee（TEE 隔离环境）付费变体，免费池三条口径一格未动"
+ "092": "OpenRouter 目录 464→470：新增 6 条里 5 条是 :tee（TEE 隔离环境）付费变体，免费池三条口径一格未动",
+ "093": "Qoder 双版同日开 MiniMax M4 每日免费额度（12/8–12/12）；fal 送 HappyWan 2 段、Devin 今日到期"
 }

@@ -3,9 +3,9 @@
 > 本文件由 `.workbuddy/build_index.py` **自动生成，请勿手工编辑**。
 > 重建：`python .workbuddy/build_index.py`
 
-共 **92 期**（2026-09-14 ~ 2026-12-08），Markdown 合计 **11107649 B ≈ 10847 KB**。
+共 **93 期**（2026-09-14 ~ 2026-12-08），Markdown 合计 **11212000 B ≈ 10949 KB**。
 
-**站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **123 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
+**站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **126 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
 
 另有 **《常驻权益总账》**（`常驻权益总账.md` ／ 网页版 `standing.html`）：**202 条**没有确切截止日的长期权益，全量原文、不逐期重印。
 
@@ -103,11 +103,12 @@
 | **090** | 2026-12-06 | Qwen4 社区 GGUF 一天翻倍：unsloth 742 万下载，官方仓仍是 6.36 万 | 115,944 B | 14 | 262743 B | 390–393 |
 | **091** | 2026-12-07 | OpenRouter 免费池再少一条：ERNIE 5.5 Flash Preview 的免费端点下架，零价档 15→14 | 117,347 B | 14 | 265038 B | 394–397 |
 | **092** | 2026-12-08 | OpenRouter 目录 464→470：新增 6 条里 5 条是 :tee（TEE 隔离环境）付费变体，免费池三条口径一格未动 | 122,130 B | 17 | 274295 B | 398–401 |
+| **093** | 2026-12-08 | Qoder 双版同日开 MiniMax M4 每日免费额度（12/8–12/12）；fal 送 HappyWan 2 段、Devin 今日到期 | 104,351 B | 9 | 240616 B | — |
 
 ## 台账与结构化数据（内部，不对外展示）
 
 - **信源分级台账** `AI信息源分级清单-T0-T4.md`：296 条（T0 179 / T1 19 / T2 18 / T3 44 / T4 36）
-- **截止时间表** `.workbuddy/data/deadlines.csv`：270 条（由 `extract_deadlines.py` 从最新一期重建）
+- **截止时间表** `.workbuddy/data/deadlines.csv`：273 条（由 `extract_deadlines.py` 从最新一期重建）
 - **已固化条目库** `.workbuddy/data/frozen_items.md`（防重复往期）
 - **待澄清口径** `.workbuddy/data/open_questions.md`
 - **信源命中统计** `.workbuddy/data/source_hits.csv`（品牌提及口径，用于筛零命中源）
