@@ -12,12 +12,12 @@ token,移动云 Token 赠送,"2,500 万 Token",2026-12-31,12/31,live,新用户
 token,xAI Grok 新号额度,$25,,领取后 30 天,live,新号，需先领取才起算
 token,TypeSafe AI Jev,注册送 $5（≈1.19 亿输入 token）,,未公布,live,注册，免绑卡
 token,Muse 邀请码,10 亿 tokens / 码，最多 20 人,,未公布,live,持邀请码
-api,OpenRouter 免费档,464 个模型（:free 12 条、零价计量 15、:batch 90、:tee 4）｜472 → 464（−8）；glm-5.3-flash 零售 $0.15/$0.50 → $0.225/$0.75（+50%），:batch 未动,,无截止日（动态目录）；089 较 088 +4 条，另 2 条 createdAt 不在窗口内,live,只数 :free 与零价（两个口径不同）；tinsel-alpha 无 :free 后缀；:batch 90 条第 4 期不动
+api,OpenRouter 免费档,470 个模型（:free 11 条、零价计量 14、:batch 90、:tee 9）｜464 → 470（+6）；六条净增里五条对得上 :tee（TEE 隔离执行环境，不是免费）；免费池三条口径第 2 期不动；glm-5.3-flash 零售 $0.0399/$0.0784（第 4 次调价，首次一涨一跌）,,无截止日（动态目录）；089 较 088 +4 条，另 2 条 createdAt 不在窗口内,live,只数 :free 与零价（两个口径不同）；tinsel-alpha 无 :free 后缀；:batch 90 条第 4 期不动
 over,OpenRouter stealth/crouton-alpha,免费隐身模型 · 100 万上下文 · $0,2026-11-09,11/9 起目录条目被删、llms.txt 404,over,—
 api,OpenRouter recursive/flint-v1.1:free,"免费，262,144 上下文（旧 v1.0:free 本期出目录；别名 ~recursive/flint-latest:free 同步在架、同 ctx）",,未公布,live,注册
 api,OpenCode GLM-5.3-Flash Free,免费，200K 上下文,,未公布（官方口径 limited time）,live,仅限平台内，不是通用 API
 api,OpenCode DeepSeek V4.1 Flash Free,免费，200K 上下文,,未公布,live,仅限平台内
-api,OpenCode 免费模型清单,"10 项（2026-12-02 实读，11 → 10：beam-free 掉出；页 109,584 字节，−836）",,"无截止日；页 110,635 字节连续第 3 期同字节、免费段 11 个 id",live,静态只说明页面没动；hy4-flash-free 仍在，但 WorkBuddy 限免已到期
+api,OpenCode 免费模型清单,"12 个 id（2026-12-08 实读）｜页 111,569 字节（+456）；beam-free 第 7 期未回；三个 alpha 在列（seaglass / tidepool / tinsel）",,"无截止日；页 110,635 字节连续第 3 期同字节、免费段 11 个 id",live,静态只说明页面没动；hy4-flash-free 仍在，但 WorkBuddy 限免已到期
 api,OpenRouter Thinking Machines Inkling 2 Small (free),0 元／百万 token · 100 万上下文 · 594B 总参 / 17B 激活,,未公布（:free 条目，官方未给下架日）,live,注册即用；⚠️ HF 上没有权重（连续第 4 期），只能通过平台调用
 api,OpenCode LongCat 2.5 Free,免费（限免两周）,2026-11-22,11/22 起从 Free models 段消失（077 期核实）；弃用表同日标的是 LongCat-2.0，行名不同、不写因果,over,仅限 OpenCode 内；⚠️ 厂商官方站 免费/限免/额度 各 0 命中，只有分发层在说
 api,MiniMax 开放平台 M3 / M2,免费试用,2026-11-07,11/7,over,注册
@@ -66,7 +66,7 @@ over,ZCode / BigModel 新用户试用,—,,域名已易主，登记项失效,ove
 oss,OpenAI Signals v3.0 数据集,165 类工作活动 · 近 100 国 · 2025 Q1–2026 Q3 季度序列,,无结束日,live,免登录直接下载；CC BY 4.0 须署名或引用
 api,百度智能云 文档解析（Unlimited-OCR）API,限时免费：个人实名 200 页 / 企业实名 1000 页,,官方未给结束日,live,实名认证；免部署，QPS 2/5
 oss,百度 文心 Unlimited OCR 2 开放权重,MIT 许可 · 权重 + 技术报告 + SGLang wheel 全开放,,无结束日（永久开放）,live,本地跑需 A800-80GB 级显存
-cloud,Google Antigravity 个人免费档,"$0/month · 免费档 1 个模型（Gemini 4 Hydrogen）· 最后有效读数 089（182,081 字节）；本期 /pricing 两次 000、未复核",,无结束日；11/30 移除三个第三方模型已执行（第 5 期读数：Will be removed 0 处）,live,Baseline agent quota 仍无数字（第 20 期）；Gemini 3.8 Flash 只在企业档，未回免费档
+cloud,Google Antigravity 个人免费档,"$0/month · 免费档 1 个模型（Gemini 4 Hydrogen）· 第 7 期读数（182,873 字节、与上期逐字相同、无 </html> 收尾）；首页本期恢复 200",,无结束日；11/30 移除三个第三方模型已执行（第 5 期读数：Will be removed 0 处）,live,Baseline agent quota 仍无数字（第 20 期）；Gemini 3.8 Flash 只在企业档，未回免费档
 cloud,Google Antigravity 科研/安全 6 个月免费档,最高使用档位免费 6 个月（官方逐字 for 6 months）,,6 个月（起点是获批日）,live,"需申请；subject to eligibility, capacity, and selection"
 api,Kimi 文件相关接口限时免费,文件内容抽取 / 文件存储 两个接口本身不产生费用,,官方未给结束日,live,⚠️ 模型调用仍按量计费；文档内容作 Input 传输也计费
 api,Anthropic Claude for Teachers,免费使用高级 Claude 能力 + 教学技能库 + 循证课程对接,,官方未给结束日与额度数字,live,仅限美国 verified K-12 教师；S-1 招股书原文口径
@@ -93,32 +93,32 @@ token,智谱 AutoClaw 国内站 M11W3 每周福利（100M Tokens）,"100M Tokens
 api,Google Antigravity 免费档 11/30 撤模型（旧称「三个」，实为 4 个）,已执行：免费档 5 → 1（只剩 Gemini 4 Hydrogen）；Will be removed 13 处 → 0 处；Gemini 3.8 Flash 一并撤走,2026-11-30,"11/30 今日截止（美西未过完）；页面 188,088 字节第 6 期同值、5 模型 4 挂脚注",over,截至 11/30 18:20 仍未撤；撤完只剩 Gemini 4 Hydrogen
 edu,OpenAI ChatGPT for Academic Researchers 扩容至 20 万研究者,"本轮 50,000 个名额、每名额带 2 名协作者（合计最多 150,000 人）；档位是 Plus",,无截止日（名额制、先到先得；官方未给申请关闭日）—— 11/23 是开放申请日，不是截止日,live,**档位从 Pro 降到 Plus**（官方逐字 `most participants would have stayed within ChatGPT Plus usage limits`）；额度无数字、模型只写 `frontier models`；抽签改先到先得
 api,腾讯 Hy4 flash 进入 OpenRouter 目录（付费 · 标价五折）,输入 $0.035 / 输出 $0.1405 每百万 token（≈ 官方人民币价五折）,,无截止日（目录标价，未挂 `discount`、无 `:free` 变体）,pending,**付费条目**，进目录 ≠ 免费；`created` 换北京 11/16 22:18。按 7.1 折算正好是官方 0.5 元 / 2 元的一半 —— **汇率 7.1 是本报假设**
-oss,腾讯混元 Hy4 flash 开放权重,"220.25B 实测 · 激活 11.3B + 0.43B · 1M · Tencent Hy License｜三仓 21,105 / 4,077 / 1,849（合计 27,031，0）/ 642 likes（+3）",,无截止日（权重永久开放；许可有商用门槛，不是时间门槛）,live,"下载 +2,687 而 likes 只 +2 —— 两个字段不联动；§10 商用门槛不是时间门槛"
+oss,腾讯混元 Hy4 flash 开放权重,"220.25B 实测 · 激活 11.3B + 0.43B · 1M · Tencent Hy License｜三仓 22,655 / 4,201 / 1,932（合计 28,788，+899）/ 648 likes（+4）",,无截止日（权重永久开放；许可有商用门槛，不是时间门槛）,live,"下载 +2,687 而 likes 只 +2 —— 两个字段不联动；§10 商用门槛不是时间门槛"
 api,OpenAI GPT-6.2 Astra / Sol 发布,Astra $8 / $0.40 缓存 / $40；Sol $2 / $0.10 / $10（每百万 token）,,无截止日（模型发布；可用名单 `Plus` / `Pro` / `Enterprise` / `Edu`）,pending,"**发布名单里没有 `Free`**（官方逐字 `available to all Plus, Pro, Enterprise, and Edu users`）。`chatgpt.com/pricing` 本期 000、`/api/pricing` 未列 `gpt-6.2` → 只能说「发布页没写免费档」。`Pro 200` 首次拿到 `Ultrafast`（从 Sol 开始）"
-api,MiniMax H3-Image 4K 五折（官方页）,"第二版第 18 天仍在架：页 293,684（−19,370 字节），促销文案与六档折后价一字未改；文案无任何日期",,无截止日（新版文案删掉日期：2026-11-18 / 截止 / 结束 各 0 命中）；旧版 11/18 00:00 已过期,live,最终交付图片宽 × 高 ≥ 1660 万像素（4096² = 1677.7 万，刚好过线）；与旧版是同一活动两个版本
+api,MiniMax H3-Image 4K 五折（官方页）,"第二版第 20 天仍在架：页 313,054（与 088 / 091 同值），促销文案与六档折后价一字未改；文案无任何日期",,无截止日（新版文案删掉日期：2026-11-18 / 截止 / 结束 各 0 命中）；旧版 11/18 00:00 已过期,live,最终交付图片宽 × 高 ≥ 1660 万像素（4096² = 1677.7 万，刚好过线）；与旧版是同一活动两个版本
 api,DeepSeek 服务端搜索 / 抓取不计费,调用模型时触发的 `web tools` / `web_search` 不再单独计费（原 $0.75 / 千次归零）,,11/18 12:00（北京）起生效；结果并入上下文按 token 计,live,**单独调 `Search` / `Fetch` API 仍 $0.75 / 千次**（同页表未变）。免的是「模型自己搜」，不是「你去搜」；读进去的正文仍按 token 收
 oss,范式 Phai-A1-35B-1M 开放权重,"35.1B 全 BF16 · 1M · Apache-2.0 · 29 文件 · 底座 Qwen3.6-35B-A3B｜926 下载（+29）/ 47 likes（+1）；同门 Phai-M1（视频）8,676（+6,495）/ 13 likes",,无截止日（权重永久开放）；建仓 11/12、末次推送 11/25、媒体 11/30,live,BF16 约 70.2GB，单卡 3090 须量化；同门两个许可（M1 是 LTX-2.x Community License），不能互套
 oss,MatOS 材料科研智能体（开源）,"3,135 数据集 / 386 技能 / 104 工作流 / 51 角色 / 48 款计算软件",,无截止日（arXiv + GitHub 双开源）,live,基准均在同底座前提下：ResearchClawBench +33.6%、材料任务 +80.8%；DuoCompNet MAE 低 13.6%。**开源 ≠ 免费算力**，要自己的模型与机器
-token,智谱 AutoClaw 国内站 M11W4 每周福利（100M Tokens）,"100M Tokens ＝ 10,000 积分（第 3 周维持 100M）",2026-11-29,11/29 23:59 已收口（已过 7 天）；M11W5 第 15 期仍 404，本周（11/30–12/6）整周空窗、12/6 23:59 结束,over,锁客户端、导不出 API；本周 12/6 23:59 结束后仍无，措辞才可升级为「连续缺席」
+token,智谱 AutoClaw 国内站 M11W4 每周福利（100M Tokens）,"100M Tokens ＝ 10,000 积分（第 3 周维持 100M）",2026-11-29,11/29 23:59 已收口（已过 9 天）；M11W5 第 17 期仍 404，上周（11/30–12/6）整周 0 期已确认；本周 12/8 第 2 天仍无 M11W6,over,锁客户端、导不出 API；本周 12/6 23:59 结束后仍无，措辞才可升级为「连续缺席」
 oss,Thinking Machines Inkling 2 Mini 开放权重,"26.4B 总参 / 3.4B 激活（循环层跑 3 次）· 权重约 20GB｜335,645 下载（0）/ 4,116 likes（+150）",,无截止日（Apache-2.0，权重永久开放）；公告 2026-11-20 PT ＝ 北京 11/21 04:28,live,本期唯一「下载涨、点赞跌」的仓；权重约 20GB（多为原生 NVFP4），官方实测机 MacBook Pro M5 Pro 48GB
 oss,腾讯混元 Hy4（770B）开放权重,"770B 总参 / 激活 49B + 视觉 1.23B · 1M 上下文 · 78 层｜三仓 5,934 / 1,475 / 1,883（+665）/ 372 likes",,无截止日（权重永久开放；Tencent Hy License，须读 LICENSE 原文）,live,三仓权重 11/20 03:05Z（北京 11:05）同批落盘；BF16 约 1.5TB、FP8 约 770GB —— 开放≠可本地跑；想跑走 AngelSlim/Hy4-GGUF
 api,Thinking Machines Inkling 2 Mini API（OpenRouter）,6 个价点：$0.02625/$0.105（Darkbloom）到 $0.15/$0.60，5.71× 连续第 6 期未变；Darkbloom status 由 -2 回 0,,无截止日（按量计费）；created 北京 2026-11-21 10:19；无 :free 变体、无免费额度,live,按量计费，无 :free；地板价两期未变（$0.02625），最贵/最便宜 5.71 倍；比价必须带 ctx（131K–1M 四档）
-oss,百度 ERNIE 5.5 Flash Preview 开放权重,"280B 总参 / 14B 激活 · 1M 上下文 · Apache-2.0 · 128 个分片｜三仓 12,838 / 1,988 / 2,688（合计 17,514，+3,010）/ 488 likes（+7）",,无结束日（Apache-2.0 开放权重）；三仓北京 2026-11-23 17:00 上线，比官方承诺的 11/25 早 2 天,live,下载回到增长、likes 只 +7，两个字段不同步；BF16 约 560GB
-oss,prism-ml Ternary-Bonsai 2.5 27B（三分值 GGUF）,"27B 基座（Qwen3.8-27B 派生）· 2-bit ternary · Apache-2.0 · 不 gated｜1,100,607 下载（0）/ 1,307 likes",,无结束日（开放权重；建仓 2026-11-24 16:32Z）,live,"上期还差 37,459 到百万，本期自己过去了；unsloth 版本期未取，不顺着序号往下写"
+oss,百度 ERNIE 5.5 Flash Preview 开放权重,"280B 总参 / 14B 激活 · 1M 上下文 · Apache-2.0 · 143 个文件｜Preview 三仓 14,052 / 2,138 / 3,047（合计 19,237，+869）/ 497 likes；同门 Base 两仓 7,464 / 3,335（合计 10,799，−86，主仓连降 2 期、BF16 反向 +61）；OpenRouter 的 :free 端点连续第 2 期缺席",,无结束日（Apache-2.0 开放权重）；三仓北京 2026-11-23 17:00 上线，比官方承诺的 11/25 早 2 天,live,下载回到增长、likes 只 +7，两个字段不同步；BF16 约 560GB
+oss,prism-ml Ternary-Bonsai 2.5 27B（三分值 GGUF）,"27B 基座（Qwen3.8-27B 派生）· 2-bit ternary · Apache-2.0 · 不 gated｜1,205,913 下载（+42,319）/ 1,407 likes",,无结束日（开放权重；建仓 2026-11-24 16:32Z）,live,"上期还差 37,459 到百万，本期自己过去了；unsloth 版本期未取，不顺着序号往下写"
 oss,蚂蚁 inclusionAI Ming-Image-0.2-Design（MIT 图像生成）,MIT 许可 · 6B · text-to-image · 支持 RGBA 与文字渲染｜923 下载（+507）/ 248 likes（+68）,,无结束日（MIT 开放权重）；11/29 18:57 官方开源稿；AA-Image-T2I v2.1 开放权重第一（媒体转述）,live,downloads 仍为 0 是批次快照所致，不等于没人用（避坑 345）；设计稿/电商主图场景
-oss,中国电信 Xing4.1-Preview 开放权重,"286.5B 全 BF16 · 285B 总参 / 17B 激活 · 1M 上下文 · Apache-2.0 · 59 个文件｜主仓 18,624（+4,821）/ 1,333 likes",,无结束日（Apache-2.0；建仓北京 2026-11-25 08:56）,live,BF16 约 573GB，本地跑不起来；免费额度走电信星辰 / 硅基流动两条渠道，均 12/15 止
-token,智谱 AutoClaw 小红书分享活动,"10M Tokens（1,000 积分）· 第 6 天；每人限一次、笔记须保持公开；同站 M11W5 第 14 期 404",,无截止日（2026-11-30 起；每天 10:00 审核，积分到账起 7 天有效）,live,关注官方号并发一篇带 #AutoClaw 的公开笔记；每人一次；笔记不可删，取关可收回
+oss,中国电信 Xing4.1-Preview 开放权重,"285B 总参 / 17B 激活 · 1M 上下文 · Apache-2.0 · 59 个文件｜19,112 下载 / 1,337 likes；12/7 电信生态大会「正式发布」，权重 11/25 已开",,无结束日（Apache-2.0；建仓北京 2026-11-25 08:56）,live,BF16 约 573GB，本地跑不起来；免费额度走电信星辰 / 硅基流动两条渠道，均 12/15 止
+token,智谱 AutoClaw 小红书分享活动,"10M Tokens（1,000 积分）· 第 9 天；每人限一次、笔记须保持公开；同站 M11W5 第 17 期 404",,无截止日（2026-11-30 起；每天 10:00 审核，积分到账起 7 天有效）,live,关注官方号并发一篇带 #AutoClaw 的公开笔记；每人一次；笔记不可删，取关可收回
 oss,范式 Phai-M1 视频生成开放权重,"text-to-video · 34 文件 · 22B · LTX-2.x Community License（不是 Apache）｜2,045 下载 / 12 likes",,无结束日（权重已开放）；建仓 11/25 09:55 北京，媒体 11/30 11:41 发稿,live,tags 无 license:，商用许可未核；与 Phai-A1 同门，A1 为 Apache-2.0
-oss,百度文心 Unlimited-SVG 开放权重,"约 0.5B 激活 · 图片转可编辑 SVG · MIT · 单分片 · 19 文件｜24,016 下载（0）/ 2,050 likes（+184）",,无结束日（开放权重）；lastModified 2026-12-01 10:09Z,live,开放权重，本地可跑；总参未读出
-oss,亚马逊 Ergo 开放权重（1.1T / 55B 激活）,"1.1T 总参 / 55B 激活 / 1M 上下文 · MXFP4 626 GB 起 · 自有许可可商用（年营收超 2000 万美元做 MaaS 须另签）｜四仓 20,274 / 3,414 / 1,853 / 3,469（合计 29,010，+1,049）/ 2,651 likes（+93）",,,live,开放权重；最小 626 GB，本地跑不起来；dspark 仓下载超 mxfp8 两倍，不同精度不能合并算热度
+oss,百度文心 Unlimited-SVG 开放权重,"约 0.5B 激活 · 图片转可编辑 SVG · MIT · 单分片 · 19 文件｜28,491 下载（+3,059）/ 2,724 likes（+111，本报记录以来最低）",,无结束日（开放权重）；lastModified 2026-12-01 10:09Z,live,开放权重，本地可跑；总参未读出
+oss,亚马逊 Ergo 开放权重（1.1T / 55B 激活）,"1.1T 总参 / 55B 激活 / 1M 上下文 · MXFP4 626 GB 起 · 自有许可可商用（年营收超 2000 万美元做 MaaS 须另签）｜四仓 27,306 / 4,143 / 2,193 / 4,024（合计 37,666，+5,583）/ 2,929 likes",,,live,开放权重；最小 626 GB，本地跑不起来；dspark 仓下载超 mxfp8 两倍，不同精度不能合并算热度
 oss,Google DeepMind CellGemma（单细胞扰动预测）,Gemma 4 E4B · Apache-2.0 · 5.64 亿细胞状态训练 · 单卡可跑｜36 下载 / 135 likes（仓 created 9/27，早 68 天）,,,live,开放权重；详情接口连续 3 次 429，读数取列表接口与模型卡
 oss,Ai2 DR Tulu 2（4B 深度研究智能体）,Qwen3.5-4B 基座 · Apache-2.0 · 卡上挂 web / science / finance 三个数据集｜0 下载 / 15 likes（created 11/30，不到 48 小时）,,,live,开放权重；DR-Anything 代码仓未核到，不写「框架已开源」
 oss,DeepSeek DeepInfer（昇腾生产级推理代码）,"27,310 星 · Apache-2.0 · 给的是线上跑数的实测（GitHub API 7,066 字节）｜created 10/16、pushed 12/2",,,live,代码开源；面向昇腾平台，不是通用推理框架
 api,Debian 推理门户（Scaleway + Inferact）,只给 DD / DM 的免费推理额度 · 月度配额 · 12/1 重启（Kimi-K3.1 / MiniMax-M3.1-Flash / DeepSeek-v4.1-flash-1017）,,,live,需 Salsa 登录 + DD/DM 身份；月度额度用完即停
-token,电信星辰 MaaS 领 10 亿 Token,10 亿 Token（Xing4.1-Preview）· 每账号限领一次 · 电脑端核销,2026-12-15,12/15 截止（聚合层逐字「到 12月15日」· 核实日 12/2；T+9）；硅基流动第二渠道同一日期,live,聚合层口径，未回一手核；权重是 Apache-2.0，额度是另一件事
-token,微信小程序云开发送 10 亿 Token,10 亿 Token + 10 万张生图（生文 hy4-flash / hy4，限云开发内、需实名）,2026-12-31,活动到 12/31；hy4-preview 12/7 00:00 下线（剩 11 小时 20 分），换模型要在那之前（核实日 11/30）,live,聚合层口径，未回一手核；两个日期不是一回事
+token,电信星辰 MaaS 领 10 亿 Token,10 亿 Token（Xing4.1-Preview）· 每账号限领一次 · 电脑端核销,2026-12-15,12/15 截止（聚合层逐字「到 12月15日」· 核实日 12/2；T+7）；硅基流动第二渠道同一日期；Xing4.1-Preview 本期在电信生态大会「正式发布」,live,聚合层口径，未回一手核；权重是 Apache-2.0，额度是另一件事
+token,微信小程序云开发送 10 亿 Token,10 亿 Token + 10 万张生图（生文 hy4-flash / hy4，限云开发内、需实名）,2026-12-31,活动到 12/31；卡片核实日更新为 12/7：hy4-preview 12/7 零点「转 hy4」、hy3 12/30 零点「转 hy4-flash」—— 是换模型，不是关活动,live,聚合层口径，未回一手核；两个日期不是一回事
 oss,Lumine2 开放权重（实时键鼠 / 游戏 Agent）,"9.65B（Qwen3.5-9B 基座）· Apache-2.0 · 实时键鼠游戏 Agent · 配套数据集成套派生仓（EN / GGUF / MLX / W4A16）｜1,208 下载 / 231 赞（12/2 建仓当天）",,无结束日（权重已开放）,live,「实时」是训练目标、不是延迟承诺；LICENSE 是 Apache-2.0，可商用
 api,OpenRouter particle-ai/particle-1:free,"零价档 · 1,048,576 上下文（本期回归目录；同门付费档 particle-1 为 $0.07 / $0.50 每百万）",,未公布,live,注册
-oss,阿里 Qwen4-35B-A3B 开放权重（35B 总参 / 3B 激活 / 1M 上下文）,"Apache-2.0 · 55 个文件 · 33 分片 · 权重当天可下｜详情 63,617 下载（0）/ 5,289 likes（+508）；同门 -FP8 36,015 / 516",,无结束日（开放权重）；建仓 2026-12-03T02:45:46Z（北京 12/3 10:45）,live,"HF 直接下载，不需申请；列表接口同期给 33,535 —— 两个数不是一个时点的快照"
-oss,面壁 MiniCPM5-15B-A2.5B 开放权重（端侧 MoE）,"15B 总参 / 2.5B 激活 · Apache-2.0 · 16 个文件 · 手机与 PC 本地跑｜6,248 下载 / 690 likes（详情接口）；官方 GGUF 仓 74,137 / 127",,无结束日（权重已开放）；created 2026-11-18T12:49:58Z（北京 11/18 20:49），媒体 12/5 15:43 才报,live,52 tok/s 是「无内存限制」，约 3GB 内存下是 30 tok/s；双奥数金牌为媒体与厂商口径、本报未复跑
-oss,Qwen4-35B-A3B 的 GGUF 量化版（unsloth 等）,"4-bit 量化、单文件可跑 · 社区仓 ≥ 40 个变体｜unsloth 7,423,061 下载（+3,844,688，一天翻倍）/ 1,816 likes，是官方仓的 116.7 倍",,无结束日（社区仓，非官方）,live,24 小时内新增一批 abliterated / uncensored 变体；社区仓不是官方权重，许可与行为都要另看
+oss,阿里 Qwen4-35B-A3B 开放权重（35B 总参 / 3B 激活 / 1M 上下文）,"Apache-2.0 · 55 个文件 · 33 分片 · 权重当天可下｜详情 133,411 下载（+30,628）/ 6,476 likes（+350）；同门 -FP8 91,155 / 666",,无结束日（开放权重）；建仓 2026-12-03T02:45:46Z（北京 12/3 10:45）,live,"HF 直接下载，不需申请；列表接口同期给 33,535 —— 两个数不是一个时点的快照"
+oss,面壁 MiniCPM5-15B-A2.5B 开放权重（端侧 MoE）,"15B 总参 / 2.5B 激活 · Apache-2.0 · 16 个文件 · 手机与 PC 本地跑｜16,940 下载（+5,608）/ 984 likes（+50）；官方 GGUF 仓 122,223 / 226",,无结束日（权重已开放）；created 2026-11-18T12:49:58Z（北京 11/18 20:49），媒体 12/5 15:43 才报,live,52 tok/s 是「无内存限制」，约 3GB 内存下是 30 tok/s；双奥数金牌为媒体与厂商口径、本报未复跑
+oss,Qwen4-35B-A3B 的 GGUF 量化版（unsloth 等）,"4-bit 量化、单文件可跑 · 社区仓 ≥ 200 个变体（limit=200 打满，40/100/200 三档全打满）｜unsloth 14,430,809 下载（+3,184,800）/ 2,466 likes，是官方仓的 108.2 倍",,无结束日（社区仓，非官方）,live,24 小时内新增一批 abliterated / uncensored 变体；社区仓不是官方权重，许可与行为都要另看
