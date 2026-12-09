@@ -12,7 +12,7 @@ token,移动云 Token 赠送,"2,500 万 Token",2026-12-31,12/31,live,新用户
 token,xAI Grok 新号额度,$25,,领取后 30 天,live,新号，需先领取才起算
 token,TypeSafe AI Jev,注册送 $5（≈1.19 亿输入 token）,,未公布,live,注册，免绑卡
 token,Muse 邀请码,10 亿 tokens / 码，最多 20 人,,未公布,live,持邀请码
-api,OpenRouter 免费档,470 个模型（:free 11 条、零价计量 14、:batch 90、:tee 9）｜464 → 470（+6）；六条净增里五条对得上 :tee（TEE 隔离执行环境，不是免费）；免费池三条口径第 2 期不动；glm-5.3-flash 零售 $0.0399/$0.0784（第 4 次调价，首次一涨一跌）,,无截止日（动态目录）；089 较 088 +4 条，另 2 条 createdAt 不在窗口内,live,只数 :free 与零价（两个口径不同）；tinsel-alpha 无 :free 后缀；:batch 90 条第 4 期不动
+api,OpenRouter 免费档,475 个模型（:free 12 条、零价计量 14、:batch 92、:tee 13）｜470 → 475（+5）｜零价计量 14 是「一进一出」：muse-ember-1.1:free 进、tinsel-alpha 出；glm-5.3-flash 零售 $0.042/$0.184（第 5 次调价，输出 +134.7%）,,无截止日（动态目录）；089 较 088 +4 条，另 2 条 createdAt 不在窗口内,live,只数 :free 与零价（两个口径不同）；tinsel-alpha 无 :free 后缀；:batch 90 条第 4 期不动
 over,OpenRouter stealth/crouton-alpha,免费隐身模型 · 100 万上下文 · $0,2026-11-09,11/9 起目录条目被删、llms.txt 404,over,—
 api,OpenRouter recursive/flint-v1.1:free,"免费，262,144 上下文（旧 v1.0:free 本期出目录；别名 ~recursive/flint-latest:free 同步在架、同 ctx）",,未公布,live,注册
 api,OpenCode GLM-5.3-Flash Free,免费，200K 上下文,,未公布（官方口径 limited time）,live,仅限平台内，不是通用 API
@@ -124,4 +124,5 @@ oss,面壁 MiniCPM5-15B-A2.5B 开放权重（端侧 MoE）,"15B 总参 / 2.5B �
 oss,Qwen4-35B-A3B 的 GGUF 量化版（unsloth 等）,"4-bit 量化、单文件可跑 · 社区仓 ≥ 200 个变体（limit=200 打满，40/100/200 三档全打满）｜unsloth 14,430,809 下载（+3,184,800）/ 2,466 likes，是官方仓的 108.2 倍",,无结束日（社区仓，非官方）,live,24 小时内新增一批 abliterated / uncensored 变体；社区仓不是官方权重，许可与行为都要另看
 token,Qoder 国际版 / 国内版 MiniMax M4 每日限免,2.74T 参数 / 原生多模态 / 1M 上下文｜每日专属额度内 0× 计费（不消耗 Credits），超额 0.16×（8 折）续用；12/8 01:00–12/12 24:00,2026-12-12,12/12 24:00（北京，官方逐字「至 2026 年 12 月 12 日 24:00」）；每日 00:00（UTC+8）重置、不结转,live,仅新注册与个人版付费老用户（国内版含会员卡）；体验版/团队/企业档继续 8 折；自动生效、无需领取；同账号多端共享一份
 token,fal 上线阿里 HappyWan（登录送 2 段）,免费 2 段 480p（launch week 起 12/7，仅 fal Agent 内）｜付费计划 12/14 前入：Starter 5 / Standard 15 / Pro 100 / Max 250 段 720p，用至 1/31,2026-12-14,12/14 领额度截止（官方逐字 by December 14，未给时刻）；领到后 1/31 前用完,live,必须登录；只有 480p；首 7 天 5 折是限时价、不是免费；额度不结转
-token,Cognition Devin SWE-2.1 限免,Devin Desktop / Devin CLI 自助付费档｜免费至 12/8 23:59 PT（＝北京 12/9 15:59）；此后至 2027/1/30 按 $0.50/$2.50/$0.05 每百万计价,2026-12-09,"北京 12/9 15:59（＝太平洋时间 12/8 23:59，官方逐字 through December 8, 2026 (Pacific time)）",live,Ultrafast 与 cloud 会话不参与；SWE-2（11/30 止）、SWE-2 Flash（12/4 18:00 UTC 止）已过期
+token,Cognition Devin SWE-2.1 限免,付费档（Pro/Max/Teams）Devin Desktop / Devin CLI 免费且无截止日；试用档仅免费至 12/8 23:59 PT（＝北京 12/9 15:59），其后至 2027/1/30 按 $0.50/$2.50/$0.05 每百万计价,,付费档无截止日（官方逐字 free with no end date）；试用档北京 12/9 15:59 转收费,live,Ultrafast 与 cloud 会话不参与；093 曾把试用档条款当成整条活动，本期已更正
+api,Meta Muse Ember 1.1 免费档（OpenRouter / OpenCode）,"meta/muse-ember-1.1:free：$0/$0、1,048,576 上下文、text+image+file+audio+video → text｜OpenCode Zen 同日上 muse-ember-1.1-free；付费基座 meta/muse-ember 仍为 $0.10/$0.50",,目录未给结束日（tinsel-alpha 同日下架，属轮换而非到期）,live,免费的是 1.1 的 :free 变体，不是基座改价；权重是否开放未核
