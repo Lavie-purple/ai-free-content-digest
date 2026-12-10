@@ -3,11 +3,11 @@
 > 本文件由 `.workbuddy/build_index.py` **自动生成，请勿手工编辑**。
 > 重建：`python .workbuddy/build_index.py`
 
-共 **94 期**（2026-09-14 ~ 2026-12-09），Markdown 合计 **11325007 B ≈ 11060 KB**。
+共 **95 期**（2026-09-14 ~ 2026-12-10），Markdown 合计 **11439114 B ≈ 11171 KB**。
 
 **站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **127 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
 
-另有 **《常驻权益总账》**（`常驻权益总账.md` ／ 网页版 `standing.html`）：**203 条**没有确切截止日的长期权益，全量原文、不逐期重印。
+另有 **《常驻权益总账》**（`常驻权益总账.md` ／ 网页版 `standing.html`）：**204 条**没有确切截止日的长期权益，全量原文、不逐期重印。
 
 | 期号 | 日期 | 本期定位 | md 体积 | 表格 | 网页版 | 避坑编号 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -105,11 +105,12 @@
 | **092** | 2026-12-08 | OpenRouter 目录 464→470：新增 6 条里 5 条是 :tee（TEE 隔离环境）付费变体，免费池三条口径一格未动 | 122,130 B | 17 | 274295 B | 398–401 |
 | **093** | 2026-12-08 | Qoder 双版同日开 MiniMax M4 每日免费额度（12/8–12/12）；fal 送 HappyWan 2 段、Devin 今日到期 | 104,351 B | 9 | 240616 B | — |
 | **094** | 2026-12-09 | Meta Muse Ember 1.1 免费版双站同日上线：OpenRouter 零价档 14 条不变，tinsel-alpha 同日下架 | 113,007 B | 9 | 253848 B | — |
+| **095** | 2026-12-10 | OpenRouter 免费池首次只出不进：particle-1:free 下架、零新增，三条免费口径同减 1 | 114,107 B | 9 | 256236 B | — |
 
 ## 台账与结构化数据（内部，不对外展示）
 
 - **信源分级台账** `AI信息源分级清单-T0-T4.md`：296 条（T0 179 / T1 19 / T2 18 / T3 44 / T4 36）
-- **截止时间表** `.workbuddy/data/deadlines.csv`：274 条（由 `extract_deadlines.py` 从最新一期重建）
+- **截止时间表** `.workbuddy/data/deadlines.csv`：275 条（由 `extract_deadlines.py` 从最新一期重建）
 - **已固化条目库** `.workbuddy/data/frozen_items.md`（防重复往期）
 - **待澄清口径** `.workbuddy/data/open_questions.md`
 - **信源命中统计** `.workbuddy/data/source_hits.csv`（品牌提及口径，用于筛零命中源）
