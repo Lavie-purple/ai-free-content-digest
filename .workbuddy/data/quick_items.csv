@@ -12,7 +12,7 @@ token,移动云 Token 赠送,"2,500 万 Token",2026-12-31,12/31,live,新用户
 token,xAI Grok 新号额度,$25,,领取后 30 天,live,新号，需先领取才起算
 token,TypeSafe AI Jev,注册送 $5（≈1.19 亿输入 token）,,未公布,live,注册，免绑卡
 token,Muse 邀请码,10 亿 tokens / 码，最多 20 人,,未公布,live,持邀请码
-api,OpenRouter 免费档,466 个模型（:free 11 条、零价计量 13、prompt=0 14、:batch 88、:tee 13）｜466 → 466（进 0 / 出 0 / 留 466）；免费三格第 2 期不动；qwen4-35b-a3b:tee $0.039→$0.029,,无截止日（动态目录；本期集合 diff 实算，零进零出）,live,只数 :free 与零价（两个口径不同）；prompt=0 实算 14，含 openrouter/free 路由项
+api,OpenRouter 免费档,14 个免费档（:free 13 条、零价计量 15、prompt=0 16、:batch 88、:tee 13）｜468 条全量：进 2 / 出 0 / 留 466,,无截止日（动态目录；本期集合 diff 实算，首次「只进不出」）,live,只数 :free 与零价（两个口径不同）；prompt=0 实算 16，含 openrouter/free 路由项；免费变体随时可摘
 over,OpenRouter stealth/crouton-alpha,免费隐身模型 · 100 万上下文 · $0,2026-11-09,11/9 起目录条目被删、llms.txt 404,over,—
 api,OpenRouter recursive/flint-v1.1:free,"免费，262,144 上下文（旧 v1.0:free 本期出目录；别名 ~recursive/flint-latest:free 同步在架、同 ctx）",,未公布,live,注册
 api,OpenCode GLM-5.3-Flash Free,免费，200K 上下文,,未公布（官方口径 limited time）,live,仅限平台内，不是通用 API
@@ -66,7 +66,7 @@ over,ZCode / BigModel 新用户试用,—,,域名已易主，登记项失效,ove
 oss,OpenAI Signals v3.0 数据集,165 类工作活动 · 近 100 国 · 2025 Q1–2026 Q3 季度序列,,无结束日,live,免登录直接下载；CC BY 4.0 须署名或引用
 api,百度智能云 文档解析（Unlimited-OCR）API,限时免费：个人实名 200 页 / 企业实名 1000 页,,官方未给结束日,live,实名认证；免部署，QPS 2/5
 oss,百度 文心 Unlimited OCR 2 开放权重,MIT 许可 · 权重 + 技术报告 + SGLang wheel 全开放,,无结束日（永久开放）,live,本地跑需 A800-80GB 级显存
-cloud,Google Antigravity 个人免费档,"$0/month · 免费档 1 个模型（Gemini 4 Hydrogen）· 第 9 期读数（188,384 字节、连续第 2 期 200、无 </html> 收尾）",,无结束日；11/30 移除三个第三方模型已执行（Will be removed 0 处）,live,"Baseline agent quota 仍无数字（第 21 期）；首页 225,733 字节与 094 逐字同值"
+cloud,Google Antigravity 个人免费档,"$0/month · 免费档 1 个模型（Gemini 4 Hydrogen）· 第 10 期读数（/pricing 两次 000 断链、沿用 098 的 189,387 字节）",,无结束日；11/30 移除三个第三方模型已执行（Will be removed 0 处）；/pricing 本期断链,live,"Baseline agent quota 仍无数字（第 21 期）；首页 225,733 字节与 094 逐字同值"
 cloud,Google Antigravity 科研/安全 6 个月免费档,最高使用档位免费 6 个月（官方逐字 for 6 months）,,6 个月（起点是获批日）,live,"需申请；subject to eligibility, capacity, and selection"
 api,Kimi 文件相关接口限时免费,文件内容抽取 / 文件存储 两个接口本身不产生费用,,官方未给结束日,live,⚠️ 模型调用仍按量计费；文档内容作 Input 传输也计费
 api,Anthropic Claude for Teachers,免费使用高级 Claude 能力 + 教学技能库 + 循证课程对接,,官方未给结束日与额度数字,live,仅限美国 verified K-12 教师；S-1 招股书原文口径
@@ -122,8 +122,9 @@ api,OpenRouter particle-ai/particle-1:free,已出目录（12/10 11:51 四条口�
 oss,阿里 Qwen4-35B-A3B 开放权重（35B 总参 / 3B 激活 / 1M 上下文）,"Apache-2.0 · 55 个文件 · 33 分片｜269,386 下载（+0）/ 8,995 likes（+272）；-FP8 186,128（+0）/ 993（+5）",,无结束日（开放权重）；建仓 2026-12-03T02:45:46Z（北京 12/3 10:45）,live,HF 直接下载，不需申请；下载字段整表冻结、点赞才是当期信号（避坑 409）
 oss,面壁 MiniCPM5-15B-A2.5B 开放权重（端侧 MoE）,"15B 总参 / 2.5B 激活 · Apache-2.0 · 16 个文件 · 手机与 PC 本地跑｜28,078 下载（+0）/ 1,183 likes（+83）；官方 GGUF 仓 152,700（+0）/ 352（+50）",,无结束日（权重已开放）；created 2026-11-18T12:49:58Z（北京 11/18 20:49），媒体 12/5 15:43 才报,live,52 tok/s 是「无内存限制」，约 3GB 内存下是 30 tok/s；双奥数金牌为媒体与厂商口径、本报未复跑
 oss,Qwen4-35B-A3B 的 GGUF 量化版（unsloth 等）,"4-bit 量化、单文件可跑 · 社区仓 ≥ 200 个变体（limit=200 打满）｜200 条合计 68,318,387（−34,019，集合换人）；unsloth 26,277,564（+0）/ likes 3,622（+113）",,无结束日（社区仓，非官方）,live,24 小时内新增一批 abliterated / uncensored 变体；合计变化不等于老仓涨了
-token,Qoder 国际版 / 国内版 MiniMax M4 每日限免,2.74T 参数 / 原生多模态 / 1M 上下文｜每日专属额度内 0× 计费（不消耗 Credits），超额 0.16×（8 折）续用；活动 12/8 01:00–12/12 24:00,2026-12-12,12/12 24:00（北京）已结束，过 15 小时 12 分；页面字节与上期全同、未摘页,over,每日额度 00:00 重置、不结转、过期不能补领；仅新注册＋个人版付费老用户；权重仍未开
-token,fal 上线阿里 HappyWan（登录送 2 段）,免费 2 段 480p（launch week 起 12/7，仅 fal Agent 内）｜付费计划 12/14 前入：Starter 5 / Standard 15 / Pro 100 / Max 250 段 720p，用至 1/31｜第 6 次复核仍在,2026-12-14,12/14 领额度截止（官方逐字 by December 14，未给时刻）；launch week 止日官方未给；领到后 1/31 前用完,live,必须登录；只有 480p；首 7 天 5 折是限时价、不是免费；额度不结转
+token,Qoder 国际版 / 国内版 MiniMax M4 每日限免,2.74T 参数 / 原生多模态 / 1M 上下文｜每日专属额度内 0× 计费（不消耗 Credits），超额 0.16×（8 折）续用；活动 12/8 01:00–12/12 24:00,2026-12-12,12/12 24:00（北京）已结束，过 1 天 18 小时 7 分；两版页面第 2 期逐字节相同、未摘页,over,每日额度 00:00 重置、不结转、过期不能补领；权重仍未开；活动页已降为季度复核
+token,fal 上线阿里 HappyWan（登录送 2 段）,免费 2 段 480p（launch week 起 12/7，仅 fal Agent 内）｜付费计划 12/14 前入：Starter 5 / Standard 15 / Pro 100 / Max 250 段 720p，用至 1/31｜第 7 次复核仍在,2026-12-14,12/14 领额度截止（官方逐字 by December 14，未给时刻）＝今天；launch week 止日官方未给；领到后 1/31 前用完,live,必须登录；只有 480p；首 7 天 5 折是限时价、不是免费；额度不结转
 token,Cognition Devin SWE-2.1 限免,付费档（Pro/Max/Teams）Devin Desktop / Devin CLI 免费且无截止日；试用档仅免费至 12/8 23:59 PT（＝北京 12/9 15:59），其后至 2027/1/30 按 $0.50/$2.50/$0.05 每百万计价,,"付费档无截止日（官方逐字 free with no end date）；试用档北京 12/9 15:59 转收费；页本期仍写 through December 8, 2026（未改过去时，页 +139 字节）",live,Ultrafast 与 cloud 会话不参与；093 曾把试用档条款当成整条活动，本期已更正
 api,Meta Muse Ember 1.1 免费档（OpenRouter / OpenCode）,"meta/muse-ember-1.1:free：$0/$0、1,048,576 上下文、text+image+file+audio+video → text｜OpenCode Zen 同日上 muse-ember-1.1-free；付费基座 meta/muse-ember 仍为 $0.10/$0.50",,目录未给结束日（tinsel-alpha 同日下架，属轮换而非到期）,live,免费的是 1.1 的 :free 变体，不是基座改价；权重是否开放未核
 oss,破晓智能 PHANES AI × 哈工大（深圳）TouchWAM 触觉灵巧操作模型（全栈开源）,5 个模型仓 + 数据集仓 TouchWAM-DexMulti｜downloads 27 / 23 / 21 / 0 / 0、likes 10 / 4 / 2 / 5 / 3,,无截止日（开放权重）,live,"8,048 小时跨本体预训练、触觉监督占 62%；4 个 apache-2.0、1 个 license:other（未读原文）；Infra 与表征规范未核到独立仓（避坑 416）"
+api,智谱 GLM-5.3 免费档（OpenRouter）,z-ai/glm-5.3:free（1M 上下文、$0/$0、text→text）＋ 滚动别名 ~z-ai/glm-latest:free,,目录未给结束日（:free 是平台档位，随时可摘）,live,免费变体砍了多模态与部分参数；有平台速率限制（官方未给数）；基座 glm-5.3 仍 $0.0697/$1.4

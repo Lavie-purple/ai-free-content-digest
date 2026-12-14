@@ -3,9 +3,9 @@
 > 本文件由 `.workbuddy/build_index.py` **自动生成，请勿手工编辑**。
 > 重建：`python .workbuddy/build_index.py`
 
-共 **98 期**（2026-09-14 ~ 2026-12-13），Markdown 合计 **11793820 B ≈ 11517 KB**。
+共 **99 期**（2026-09-14 ~ 2026-12-14），Markdown 合计 **11911289 B ≈ 11632 KB**。
 
-**站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **128 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
+**站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **129 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
 
 另有 **《常驻权益总账》**（`常驻权益总账.md` ／ 网页版 `standing.html`）：**206 条**没有确切截止日的长期权益，全量原文、不逐期重印。
 
@@ -109,11 +109,12 @@
 | **096** | 2026-12-11 | 破晓智能 PHANES AI 与哈工大（深圳）全栈开源触觉灵巧操作模型 TouchWAM：HF 5 仓＋数据集仓，仓比公告早 6 天 | 117,711 B | 10 | 264534 B | — |
 | **097** | 2026-12-12 | OpenAI 发布 GPT-6.3 Astra：五档首发、额度按 3× 重置，Free 档不在名单 | 120,943 B | 10 | 268796 B | — |
 | **098** | 2026-12-13 | Qoder 的 M4 每日免费额度 12/12 24:00 到期：15 小时后页未摘、一字未改；OpenRouter 466 零进零出 | 116,052 B | 11 | 259519 B | — |
+| **099** | 2026-12-14 | OpenRouter 免费池首次只进不出：Z.ai 的 GLM-5.3 免费变体进目录、免费三口径同时 +2；Qoder 到期 42 小时页仍未改 | 117,469 B | 18 | 265435 B | — |
 
 ## 台账与结构化数据（内部，不对外展示）
 
 - **信源分级台账** `AI信息源分级清单-T0-T4.md`：296 条（T0 179 / T1 19 / T2 18 / T3 44 / T4 36）
-- **截止时间表** `.workbuddy/data/deadlines.csv`：277 条（由 `extract_deadlines.py` 从最新一期重建）
+- **截止时间表** `.workbuddy/data/deadlines.csv`：281 条（由 `extract_deadlines.py` 从最新一期重建）
 - **已固化条目库** `.workbuddy/data/frozen_items.md`（防重复往期）
 - **待澄清口径** `.workbuddy/data/open_questions.md`
 - **信源命中统计** `.workbuddy/data/source_hits.csv`（品牌提及口径，用于筛零命中源）
