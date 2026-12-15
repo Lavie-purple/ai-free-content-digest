@@ -3831,3 +3831,17 @@ commit `be94ad8` → push `1040635..be94ad8`；**`sleep 100` 时线上仍是 `08
 - **脚本**：`fetch099.sh`、`build099.py`（第四章克隆 + 天数占位推进 + 5 处定点改写）。`quick_items.csv` 改 4 行、新增 1 行（`129`）；`headlines.json` 登记 099。
 - **工程坑**：① `open()` 换行转换让 `len(encode())` < `wc -c`（Qoder 差 2、freellm 差 145）→ 字节一律 `wc -c`；② 「N 天 H 小时」必须占位后再 +1，否则双加；③ `extract_deadlines` 重建出 `281`（总账并入 146），与 098 人工对账 `277` 不同口径；④ 改总账后必须重跑 `build_site.sh`，否则 `standing.html` 日期条停在上一期（`check_site_freshness` 会红）。
 - **100 期强制动作（12 条）**：`Qoder` 季度复核；`fal` 12/14 后 2 段是否摘（第 8 次）；12/15 双到期后卡是否下架 + 官方页第 3 期缺口；`OpenRouter` 468 第 2 期与两条 GLM `:free` 存活；同夜 17 条调价是否扩散（qwen3.8-27b 官方确认）；HF 回补是否延续；GGUF 是否破 8,000 万；MiniMax M4 第 11 天；AutoClaw M11W8；AIHOT 是否续降 + ¥167 卡归因；Antigravity 第 2 次 000；长期缺口 lmarena 31 / aa 30 / grok 19。
+
+## 第 100 期（2026-12-15 12:45 截止）·「DeepSeek 1214 更新日」
+
+- **出刊完成**：窗口 `12/14 18:07 → 12/15 12:45`（18 小时 38 分，跨北京日期、未跨美西日期）；实抓 `182` 去重端点（184 次请求：200 149 / 000 18 / 404 10 / 403 3 / 412 1 / 301 1，重试恢复 2 个）。五页 `ALL GREEN`；md `128,865` B、期页 `282,928`、quick＝index `99,544`（`130` 条）、standing `338,512`、archive `63,923`（`100` 期）、details `3,167,004`、CSV `282`、总账 `207`。
+- **头条**：DeepSeek 发布 `V4.1-Flash-1214`：MIT 权重同日（created 12/12 23:40 北京，早报道 1 天 20 小时）上 HF，763.2B 总参 / 510 GB / 85 文件 / 48 分片 / 1M / 0 下载 2,214 赞；官方价目表价不变（deepseek-flash 现由 1214 服务），OpenRouter 同日上架 `$0.08/$0.10`。
+- **第二条**：OpenRouter `469`（进 1 出 0 留 468），五格 15/16/88/13/13 全平；20 条价目变动（13 token + 2 lyria + 5 web_search），qwen3.8-27b −92.2%、kimi-k3 输出 +112%、glm-5.3-flash 缓存读 +105%；`?prompt_price=0` 返回全量=参数无效。
+- **第三条**：AIHOT 58 项 ¥808（+54，3 张卡补标价）；freellm 521/298/31/442；Runway 完整页 1,339,484 +20（半截 1,196,032 作废）、Kling 18 处；Runware 6 条 promo（klingai 20% OFF 至 12/21、pruna lipsync 过期 5 天仍在）。
+- **第四条**：HF 27 单位 3,377,175（+133,253），24 涨 3 跌；GGUF 合计 83,916,338（+7,881,811）破 8,000 万；unsloth 30,442,817；DeepSeek-1214 单列不入 27 单位。
+- **第五条**：MiniMax M4 第 11 天无官方仓；Antigravity /pricing 恢复 200（188,052），免费档 $0/month 只 1 个 Gemini 4 Hydrogen；Astra Free 0、Devin through December 8 2 处 / pricing 404 第 5 期。
+- **第六条**：fal 12/14 已过 1 天页未改（520,717）；AutoClaw M11W7 整周 0 期、M11W8 首日 404（连续三周缺席）；12/15 电信星辰 / 硅基流动 / 扣子 120 积分三张卡到期。
+- **表体**：4.1 `71→71`（实质改写 10、只换数字 48、未动 13）；4.2 `64→65`（实质改写 14、补入 1 DeepSeek-1214、只换数字 29、未动 21）。三态 `A45+B1+C8+D222+E6=282`；色标 🟢205/🟡31/⚠16/🟠13/⚪11/🔴6；classify live204/pending31/unclear17/switch13/over11/crit6；🟢−live=1 第 14 期。
+- **脚本**：`b100_text_a.py` / `b100_text_b.py` / `build100.py`（两遍占位）、`extract_deadlines.py`、`ledger100.py`（206→207，改名 4 + 补入 1）、`q100.py`（quick 改 12 行 + 新增 1 行 → 130；headlines 登记 100）。`fetch100.sh` 已写。
+- **工程坑**：① 克隆改写 old 串必须逐字复制原文（含原文漏写的反引号），手改即未命中；② `compute_diff` 的 old_ch4 是切片，4.2 段用 `[index:]` 而非 `section(..., end)`；③ csv_tokens 的 C 桶判 `r["状态"]=="over"`；④ 总账 099 挂账回写未改名 → 归一化前 18 字符匹配并改名（12 字符会误配 DeepSeek-1017）；⑤ headline ≤80 字且不带竖线。
+- **101 期强制动作（脚注④ 12 条）**：DeepSeek-1214 downloads 起跳与 likes、OpenRouter 价第 2 期；OpenRouter 469 五格与 qwen 回弹 / 连续第 3 晚调价；12/15 三卡到期后撤卡与官方页第 4 期缺口；fal 2 段第 9 次复核与 250 段领取口；Runway/Runware 摘除与 12/21 到期；HF 回补第 4 期 + LongCat 第 6 期；GGUF 破 8,400 万 / unsloth 3,100 万；MiniMax M4 第 12 天；AutoClaw M11W8；AIHOT ¥808 回落与 ¥167 归因；Astra 第 5 天 Free、Devin 过去时、Antigravity 连 200；长期缺口 lmarena 32 / aa 31 / grok 20。
