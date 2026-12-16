@@ -99,5 +99,6 @@
  "097": "OpenAI 发布 GPT-6.3 Astra：五档首发、额度按 3× 重置，Free 档不在名单",
  "098": "Qoder 的 M4 每日免费额度 12/12 24:00 到期：15 小时后页未摘、一字未改；OpenRouter 466 零进零出",
  "099": "OpenRouter 免费池首次只进不出：Z.ai 的 GLM-5.3 免费变体进目录、免费三口径同时 +2；Qoder 到期 42 小时页仍未改",
- "100": "DeepSeek 发布 V4.1-Flash-1214：MIT 开源 763B 权重、API 价不变，OpenRouter 同日 $0.08/$0.10 上架"
+ "100": "DeepSeek 发布 V4.1-Flash-1214：MIT 开源 763B 权重、API 价不变，OpenRouter 同日 $0.08/$0.10 上架",
+ "101": "OpenRouter 全量 473 免费池第 2 次只进不出；DeepSeek-1214 改回官方价 $0.15/$0.60 并补 6 段峰谷表"
 }
