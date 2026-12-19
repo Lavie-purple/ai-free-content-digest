@@ -102,5 +102,6 @@
  "100": "DeepSeek 发布 V4.1-Flash-1214：MIT 开源 763B 权重、API 价不变，OpenRouter 同日 $0.08/$0.10 上架",
  "101": "OpenRouter 全量 473 免费池第 2 次只进不出；DeepSeek-1214 改回官方价 $0.15/$0.60 并补 6 段峰谷表",
  "102": "OpenRouter 472 免费三格同降 1；1214 平台价 $0.034/$0.46；HF +224,340、Qwen4 GGUF 破 9,000 万",
- "103": "Mistral 5 开源双雄（权重免费/API 付费）；OpenRouter 全量 473、免费三格全平；GGUF 破 1 亿；AIHOT 54 项/¥809"
+ "103": "Mistral 5 开源双雄（权重免费/API 付费）；OpenRouter 全量 473、免费三格全平；GGUF 破 1 亿；AIHOT 54 项/¥809",
+ "104": "OpenRouter 三格同涨 479/17/14/18；Gemini Helium 上线、Antigravity 免费档 2 模型；HF 首现 7 跌"
 }
