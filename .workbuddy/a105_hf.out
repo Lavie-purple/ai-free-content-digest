@@ -1,0 +1,63 @@
+missing in 105: []
+27 units dl: 4104489 -> 4243752 (+139263) | likes 34543 -> 34654 (+111)
+dl up/down/flat: 20 7 0
+likes up/flat/down: 10 12 5
+
+ALL 27 sorted by dl delta:
+  ternary          dl   1844180 ->   1904134 ( +59954)  likes  1759 ->  1731 (  -28)
+  qwen4_35b        dl    403520 ->    423983 ( +20463)  likes 10638 -> 10771 ( +133)
+  inkling_mini     dl    545754 ->    561240 ( +15486)  likes  4619 ->  4660 (  +41)
+  minicpm5_gguf    dl    314538 ->    327679 ( +13141)  likes   439 ->   429 (  -10)
+  qwen4_35bfp8     dl    431939 ->    441720 (  +9781)  likes  1157 ->  1133 (  -24)
+  minicpm5         dl     84916 ->     93759 (  +8843)  likes  1436 ->  1402 (  -34)
+  kimi31           dl    177173 ->    181506 (  +4333)  likes  2403 ->  2435 (  +32)
+  ergo             dl     69969 ->     73533 (  +3564)  likes  3335 ->  3351 (  +16)
+  unlimited_svg    dl     52133 ->     54865 (  +2732)  likes  3508 ->  3512 (   +4)
+  hy4              dl     14875 ->     15430 (   +555)  likes   202 ->   203 (   +1)
+  ernie_prev       dl     28190 ->     28677 (   +487)  likes   434 ->   434 (   +0)
+  lumine2          dl     15206 ->     15547 (   +341)  likes  1059 ->  1035 (  -24)
+  ergo_bf16        dl      8628 ->      8852 (   +224)  likes   155 ->   155 (   +0)
+  ernie_bf16       dl      5478 ->      5686 (   +208)  likes    18 ->    18 (   +0)
+  ming             dl      5977 ->      6174 (   +197)  likes   526 ->   527 (   +1)
+  ergo_mxfp8       dl      8193 ->      8346 (   +153)  likes    46 ->    46 (   +0)
+  ernie_fp8        dl      3023 ->      3112 (    +89)  likes    21 ->    21 (   +0)
+  phai_m1          dl     12183 ->     12260 (    +77)  likes    19 ->    19 (   +0)
+  xing41           dl     20188 ->     20244 (    +56)  likes  1287 ->  1287 (   +0)
+  hy4_base         dl      2679 ->      2717 (    +38)  likes    13 ->    13 (   +0)
+  ernie_basebf16   dl      3361 ->      3355 (     -6)  likes    50 ->    50 (   +0)
+  longcat25        dl      4344 ->      4313 (    -31)  likes   143 ->   144 (   +1)
+  longcat20        dl      1834 ->      1795 (    -39)  likes   283 ->   284 (   +1)
+  ernie_base       dl      5860 ->      5789 (    -71)  likes   317 ->   317 (   +0)
+  hy4_fbase        dl      3623 ->      3451 (   -172)  likes    28 ->    28 (   +0)
+  hy4_fp8          dl      4702 ->      4470 (   -232)  likes    28 ->    28 (   +0)
+  hy4_flash        dl     32023 ->     31115 (   -908)  likes   620 ->   621 (   +1)
+
+SINGLE / OTHERS:
+  deepseek1214                                   deepseek-ai/DeepSeek-V4.1-Flash-1214                 dl     90338 ->    110420 ( +20082) likes  3915 ->  4115 ( +200) created 2026-12-12
+  ergo_nvfp4                                     nvidia/Amazon-FMR-Ergo-NVFP4                         dl       299 ->       385 (    +86) likes     7 ->     7 (   +0) created 2026-12-11
+  ggml-org_embeddinggemma-biomed-GGUF            ggml-org/embeddinggemma-biomed-GGUF                  dl      1167 ->      2644 (  +1477) likes     3 ->     3 (   +0) created 2026-12-17
+  google_embeddinggemma-biomed                   google/embeddinggemma-biomed                         dl       407 ->      1133 (   +726) likes   146 ->   189 (  +43) created 2026-11-20
+  hydra1flash                                    perplexity-ai/hydra-1-flash                          dl       508 ->       862 (   +354) likes   161 ->   206 (  +45) created 2026-12-15
+  inkling2mini                                   thinkingmachines/Inkling-2-Mini-Base                 dl     10130 ->     11699 (  +1569) likes   560 ->   594 (  +34) created 2026-12-09
+  litert-community_embeddinggemma-biomed-740m-litert-lm litert-community/embeddinggemma-biomed-740m-litert-lm dl         8 ->        12 (     +4) likes     3 ->     3 (   +0) created 2026-12-16
+  livoice                                        tencent/LIVoice-Simul-4B                             dl       151 ->       165 (    +14) likes    18 ->    21 (   +3) created 2026-12-14
+  GONE metamodels_glimmer15
+  mistralai_NemoChonk-Flash-422B-A24B-Preview    mistralai/NemoChonk-Flash-422B-A24B-Preview          dl      1840 ->      4434 (  +2594) likes   588 ->   669 (  +81) created 2026-12-16
+  mistralai_NemoChonk-Nano-95B-A7B-Preview       mistralai/NemoChonk-Nano-95B-A7B-Preview             dl      6081 ->     15516 (  +9435) likes  1561 ->  1800 ( +239) created 2026-12-16
+  GONE nexic
+  nvfp4_qwen4                                    nvidia/Qwen4-35B-A3B-NVFP4                           dl      6679 ->      9121 (  +2442) likes   263 ->   294 (  +31) created 2026-12-14
+  GONE nvidia_cascade
+  GONE pi_intellect4
+  touchanything                                  PHANES-AI/TouchAnything-v2                           dl         0 ->         0 (     +0) likes     5 ->     5 (   +0) created 2026-12-07
+  touchwam_wiki                                  PHANES-AI/TouchWAM-Pretrain                          dl       146 ->       150 (     +4) likes    12 ->    12 (   +0) created 2026-12-03
+  xingvl2                                        XingChen-AGI/Xing-VL2.0-Decision-20261215            dl        31 ->        33 (     +2) likes     0 ->     0 (   +0) created 2026-12-15
+
+GGUF 104: n=200 total_dl=107442421 total_likes=24084
+   unsloth: unsloth/Qwen4-35B-A3B-GGUF 36286946 4338
+
+GGUF 105: n=200 total_dl=112547925 total_likes=24454
+   unsloth: unsloth/Qwen4-35B-A3B-GGUF 37639329 4411
+gguf set in/out/keep: 25 25 175
+ gguf in: ['AlekseyCalvin/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF', 'AnyuLabs/Qwen4-35B-A3B-AnyuLabsCanary-KO-GGUF', 'CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-GSQ-RCO-GGUF', 'CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-Unsloth-UD-GGUF', 'HelloHello1337/Qwen4-35B-A3B-RE-GGUF', 'IsValorum/Swift-Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF', 'Jlfn/Swift-Qwen4-35B-A3B-GGUF', 'SuperLogic/Swift-Qwen4-35B-A3B-Dflash2-GGUF', 'abacusai/Smaug-Qwen4-35B-A3B-Uncensored-Directional-GGUF', 'canarybuilds/Qwen4-35B-A3B-Breakthrough-Writer-GGUF', 'cdiamond/Qwen4-35B-A3B-1M-Operator-iMatrix-NVFP4-MTP-GGUF', 'cke-2026/Qwen4-35B-A3B-GSQ-RCO-GGUF', 'degenmeowster/Qwen4-35B-A3B-FP8-lossless-GGUF', 'dhyabi/Qwen4-35B-A3B-1GB-GGUF', 'jakeatx/Qwen4-35B-A3B-ATX-24GB-4.6bpw-GGUF', 'khimaros/unsloth-Qwen4-35B-A3B-hierophant-LoRA-GGUF', 'luispabon/Swift-Qwen4-35B-A3B-SHI4-GGUF', 'mahdisml/Qwen4-35B-A3B-UD-PLUS-GGUF', 'mradermacher/Qwen4-35B-A3B-ZhStyle-MLFix-Merged-GGUF', 'phloid777/Qwen4-35B-A3B-Unbound-PH-GGUF', 'ponzles/Qwen4-35B-A3B-hermes-adapted-xhigh-Q6_K_XL-GGUF-preview', 'ponzles/Qwen4-35B-A3B-mmproj-GGUF', 'pvxdev/Qwen4-35B-A3B-Qwark4-GGUF', 'theokiGuyOKI/Qwen4-35B-A3B-GGUF', 'tmiland/Qwen4-35B-A3B-REAP-GGUF']
+ gguf out: ['Aikimi/Huihui-Qwen4-35B-A3B-Abliterated-JP-GGUF', 'Birdlex/Qwen4-35B-A3B-CyberSec-Agent-v1-GGUF', 'FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF', 'IsValorum/ThinkingCap-Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF', 'Me-Daniel/Qwen4-35B-A3B-abliterated-GGUF', 'SolsticeAI/Qwen4-35B-A3B-GGUF', 'alesha-pro/Qwen4-35B-A3B-Uncensored-GGUF', 'anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF', 'arcane-intelligence/Qwen4-35B-A3B-GSQ-RCO-abliteration-LoRA-GGUF', 'bartowski/nokeepai_Qwen4-35B-A3B-Unbound-GGUF', 'boothbooth/Qwen4-35B-A3B-2GB-VRAM-GGUF', 'embedl/Qwen4-35B-A3B-GGUF', 'gbuzhf/Qwen4-35B-A3B-UD-Q4_K_XL-abliterated-GGUF', 'heterodoxin/qwen4-35b-a3b-uncensored-gguf', 'iapp/OpenThai2.2-Qwen4-35b-a3b-GGUF', 'ji-farthing/Qwen4-35B-A3B-Uncensored-ik-llama-GGUF', 'ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF', 'miaomiao1233/Qwen4-35B-A3B-Uncensored-Q8-GGUF', 'mmprotest/Qwen4-35B-A3B-Humanlike-Chat-GGUF', 'mradermacher/Huihui-Qwen4-35B-A3B-abliterated-i1-GGUF', 'mradermacher/Qwen4-35B-A3B-OBLITERATED-i1-GGUF', 'mradermacher/Swift-Qwen4-35B-A3B-LiberShift-GGUF', 'mradermacher/ThinkingCap-Qwen4-35B-A3B-i1-GGUF', 'omko-ai/Qwen4-35B-A3B-llama_cpp-GGUF', 'sunkencity/Qwen4-35B-A3B-OBLITERATED-MTP-GGUF']
+ common delta: 5934989 in dl: 223859 out dl: 1053344 check: 5105504

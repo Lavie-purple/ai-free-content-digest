@@ -3,9 +3,9 @@
 > 本文件由 `.workbuddy/build_index.py` **自动生成，请勿手工编辑**。
 > 重建：`python .workbuddy/build_index.py`
 
-共 **104 期**（2026-09-14 ~ 2026-12-19），Markdown 合计 **12582093 B ≈ 12287 KB**。
+共 **105 期**（2026-09-14 ~ 2026-12-20），Markdown 合计 **12728721 B ≈ 12430 KB**。
 
-**站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **141 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
+**站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **142 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
 
 另有 **《常驻权益总账》**（`常驻权益总账.md` ／ 网页版 `standing.html`）：**217 条**没有确切截止日的长期权益，全量原文、不逐期重印。
 
@@ -115,11 +115,12 @@
 | **102** | 2026-12-17 | OpenRouter 472 免费三格同降 1；1214 平台价 $0.034/$0.46；HF +224,340、Qwen4 GGUF 破 9,000 万 | 138,664 B | 17 | 298817 B | — |
 | **103** | 2026-12-18 | Mistral 5 开源双雄（权重免费/API 付费）；OpenRouter 全量 473、免费三格全平；GGUF 破 1 亿；AIHOT 54 项/¥809 | 125,666 B | 12 | 277756 B | — |
 | **104** | 2026-12-19 | OpenRouter 三格同涨 479/17/14/18；Gemini Helium 上线、Antigravity 免费档 2 模型；HF 首现 7 跌 | 146,042 B | 13 | 312149 B | — |
+| **105** | 2026-12-20 | OpenRouter 479 五格全平、7 行调价：1214 输出 −20%；HF +139,263 仍 7 跌；Skydive 免费 60 分钟/周 | 146,628 B | 13 | 314678 B | — |
 
 ## 台账与结构化数据（内部，不对外展示）
 
 - **信源分级台账** `AI信息源分级清单-T0-T4.md`：296 条（T0 179 / T1 19 / T2 18 / T3 44 / T4 36）
-- **截止时间表** `.workbuddy/data/deadlines.csv`：289 条（由 `extract_deadlines.py` 从最新一期重建）
+- **截止时间表** `.workbuddy/data/deadlines.csv`：290 条（由 `extract_deadlines.py` 从最新一期重建）
 - **已固化条目库** `.workbuddy/data/frozen_items.md`（防重复往期）
 - **待澄清口径** `.workbuddy/data/open_questions.md`
 - **信源命中统计** `.workbuddy/data/source_hits.csv`（品牌提及口径，用于筛零命中源）
