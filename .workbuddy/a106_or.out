@@ -1,0 +1,96 @@
+C:\Users\lavie\WorkBuddy\automation-2026-09-14-00-49-15\.workbuddy\a106_or.py:56: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  cr = m.get("created"); d = datetime.datetime.utcfromtimestamp(cr).strftime("%Y-%m-%d %H:%M UTC") if cr else None
+105 479 106 480 in 1 out 0 keep 479
+IN: ['thinkingmachines/inkling-2-small:tee']
+OUT: []
+105 zero: 18 | :free: 14 | prompt0: 18 | :batch: 91 | :tee: 16
+105 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall-fast:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+106 zero: 18 | :free: 14 | prompt0: 18 | :batch: 91 | :tee: 17
+106 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall-fast:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+zero diff in/out: [] []
+free diff in/out: [] []
+
+PRICING CHANGED: 16
+  amazon/ergo-1.0
+     completion: '0.00000234' -> '0.000003' (+28.2%)
+     input_cache_read: '0.00000002574' -> '0.00000003' (+16.6%)
+     prompt: '0.00000078' -> '0.000001' (+28.2%)
+     web_search: None -> '0.012'
+  deepseek/deepseek-v4-pro
+     prompt: '0.000000881228' -> '0.000000888188' (+0.8%)
+  deepseek/deepseek-v4.1-flash
+     completion: '0.00000048' -> '0.00000059' (+22.9%)
+     input_cache_read: '0.000000018' -> '0.000000002' (-88.9%)
+     prompt: '0.00000005' -> '0.00000013' (+160.0%)
+  deepseek/deepseek-v4.1-flash-1214:batch
+     completion: '0.00000015' -> '0.000000191' (+27.3%)
+     input_cache_read: '0' -> '0.000000002'
+     prompt: '0.00000005' -> '0.000000045' (-10.0%)
+  google/gemma-3-27b-it
+     completion: '0.00000045' -> '0.00000016' (-64.4%)
+     input_cache_read: '0.00000004' -> None
+  google/gemma-4-26b-a4b-it
+     completion: '0.00000016875' -> '0.000000225' (+33.3%)
+     input_cache_read: '0.000000028125' -> '0.0000000375' (+33.3%)
+     prompt: '0.00000005625' -> '0.000000075' (+33.3%)
+  moonshotai/kimi-k2.5
+     input_cache_read: None -> '0.0000001'
+  moonshotai/kimi-k3.1-pro
+     completion: '0.0000081' -> '0.000008991' (+11.0%)
+     input_cache_read: '0.000000155' -> '0.00000017205' (+11.0%)
+     prompt: '0.000000207' -> '0.0000002298' (+11.0%)
+  nvidia/nemotron-3.5-lightning
+     completion: '0.000000096' -> '0.0000001' (+4.2%)
+     input_cache_read: '0.00000001' -> '0.000000005' (-50.0%)
+     prompt: '0.00000002' -> '0.000000025' (+25.0%)
+  qwen/qwen3-235b-a22b-2507
+     completion: '0.00000055' -> '0.0000008' (+45.5%)
+     input_cache_read: None -> '0.00000005'
+     prompt: '0.00000009' -> '0.00000014' (+55.6%)
+  qwen/qwen3.5-35b-a3b
+     completion: '0.000001' -> '0.00000075' (-25.0%)
+     input_cache_read: '0.00000005' -> '0.0000000325' (-35.0%)
+     prompt: '0.00000015' -> '0.000000065' (-56.7%)
+  qwen/qwen3.8-27b:tee
+     completion: '0.00000156' -> '0.00000125' (-19.9%)
+     input_cache_read: '0.0000000204' -> '0.00000001632' (-20.0%)
+     prompt: '0.000000075' -> '0.00000004' (-46.7%)
+  z-ai/glm-5.1
+     completion: '0.00000295' -> '0.000003036' (+2.9%)
+     input_cache_read: '0.00000017014' -> '0.0000001794' (+5.4%)
+     prompt: '0.00000094' -> '0.000000966' (+2.8%)
+  z-ai/glm-5.1:tee
+     completion: '0.00000295' -> '0.000004' (+35.6%)
+     input_cache_read: '0.00000017014' -> '0.0000002' (+17.6%)
+     prompt: '0.00000094' -> '0.00000125' (+33.0%)
+  z-ai/glm-5.3
+     completion: '0.0000014' -> '0.000001554' (+11.0%)
+     input_cache_read: '0.0000000689' -> '0.0000000765' (+11.0%)
+     prompt: '0.0000000697' -> '0.0000000774' (+11.0%)
+  ~moonshotai/kimi-pro-latest
+     completion: '0.0000081' -> '0.000008991' (+11.0%)
+     input_cache_read: '0.000000155' -> '0.00000017205' (+11.0%)
+     prompt: '0.000000207' -> '0.0000002298' (+11.0%)
+numeric rows: 15 field-only rows: 1
+
+OTHER FIELD CHANGES: 19
+   ('amazon/ergo-1.0', 'top_provider.is_moderated', False, True)
+   ('amazon/ergo-1.0', 'top_provider.context_length', 1048576, 1048568)
+   ('deepseek/deepseek-v4.1-flash-1214:batch', 'top_provider.max_completion_tokens', 384000, 943718)
+   ('google/gemini-3.1-flash-image', 'top_provider.max_completion_tokens', 32768, 58982)
+   ('google/gemini-3.1-flash-image', 'top_provider.context_length', 131072, 65536)
+   ('google/gemma-3-27b-it', 'top_provider.max_completion_tokens', 117964, 16384)
+   ('moonshotai/kimi-k2.5', 'expiration_date', None, '2027-01-26')
+   ('moonshotai/kimi-k2.5', 'top_provider.max_completion_tokens', 131072, 235929)
+   ('moonshotai/kimi-k2.5', 'top_provider.is_moderated', True, False)
+   ('moonshotai/kimi-k3.1-pro', 'top_provider.max_completion_tokens', 693000, 943718)
+   ('moonshotai/kimi-k3.1-pro', 'top_provider.context_length', 770000, 1048576)
+   ('nvidia/nemotron-3.5-lightning', 'top_provider.max_completion_tokens', 65536, 235929)
+   ('qwen/qwen3-235b-a22b-2507', 'top_provider.max_completion_tokens', 16384, 235929)
+   ('qwen/qwen3.5-35b-a3b', 'top_provider.max_completion_tokens', 235929, 131072)
+   ('qwen/qwen3.8-27b:tee', 'top_provider.is_moderated', False, True)
+   ('z-ai/glm-5.1', 'top_provider.max_completion_tokens', 65535, 128000)
+   ('z-ai/glm-5.1', 'top_provider.context_length', 202752, 200000)
+   ('~moonshotai/kimi-pro-latest', 'top_provider.max_completion_tokens', 693000, 943718)
+   ('~moonshotai/kimi-pro-latest', 'top_provider.context_length', 770000, 1048576)
+NEW thinkingmachines/inkling-2-small:tee | name: Thinking Machines: Inkling 2 Small (TEE) | created: 2026-11-09 22:04 UTC | $ 0.0000003 0.000001 | ctx 524288 | ow True
