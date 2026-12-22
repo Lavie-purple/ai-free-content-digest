@@ -1,0 +1,65 @@
+C:\Users\lavie\WorkBuddy\automation-2026-09-14-00-49-15\.workbuddy\a107_or.py:56: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  cr = m.get("created"); d = datetime.datetime.utcfromtimestamp(cr).strftime("%Y-%m-%d %H:%M UTC") if cr else None
+106 480 107 488 in 8 out 0 keep 480
+IN: ['anthropic/claude-opus-5.6', 'anthropic/claude-sonnet-5.6', 'moonshotai/kimi-k3.1-pro:tee', 'openai/gpt-6.2-cyber', 'subquadratic/subq-savant-1.5', 'z-ai/glm-5.3:tee', '~moonshotai/kimi-pro-latest:tee', '~z-ai/glm-latest:tee']
+OUT: []
+106 zero: 18 | :free: 14 | prompt0: 18 | :batch: 91 | :tee: 17
+106 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall-fast:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+107 zero: 18 | :free: 14 | prompt0: 18 | :batch: 91 | :tee: 21
+107 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall-fast:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+zero diff in/out: [] []
+free diff in/out: [] []
+
+PRICING CHANGED: 11
+  amazon/ergo-1.0:batch
+     completion: '0.0000015' -> '0.00000125' (-16.7%)
+     prompt: '0.0000005' -> '0.0000004' (-20.0%)
+  cognitivecomputations/dolphin-mistral-24b-venice-edition
+     completion: '0.0000009' -> '0.00000045' (-50.0%)
+     prompt: '0.0000002' -> '0.0000001' (-50.0%)
+  deepseek/deepseek-v4-pro-0813
+     completion: '0.00000198' -> '0.00000396' (+100.0%)
+     input_cache_read: '0.000000022' -> '0.000000044' (+100.0%)
+     prompt: '0.00000066' -> '0.00000132' (+100.0%)
+  deepseek/deepseek-v4.1-flash-1214
+     completion: '0.0000006' -> '0.00000046' (-23.3%)
+     input_cache_read: '0.0000000165' -> '0.000000009' (-45.5%)
+  deepseek/deepseek-v4.1-flash-1214:batch
+     completion: '0.000000191' -> '0.000000182' (-4.7%)
+  google/gemma-3-4b-it
+     completion: '0.0000001' -> '0.00000005' (-50.0%)
+     input_cache_read: None -> '0.00000002'
+     prompt: '0.00000005' -> '0.00000004' (-20.0%)
+  openai/gpt-oss-120b
+     completion: '0.00000017' -> '0.00000036' (+111.8%)
+     input_cache_read: '0.0000000185' -> None
+     prompt: '0.000000037' -> '0.00000009' (+143.2%)
+  z-ai/glm-5.3-flash
+     completion: '0.000000184' -> '0.0000006' (+226.1%)
+     input_cache_read: '0.000000041' -> '0.00000002' (-51.2%)
+     prompt: '0.000000042' -> '0.00000011' (+161.9%)
+  ~deepseek/deepseek-flash-latest
+     completion: '0.0000006' -> '0.00000046' (-23.3%)
+     input_cache_read: '0.0000000165' -> '0.000000009' (-45.5%)
+  ~deepseek/deepseek-pro-latest
+     completion: '0.00000198' -> '0.00000396' (+100.0%)
+     input_cache_read: '0.000000022' -> '0.000000044' (+100.0%)
+     prompt: '0.00000066' -> '0.00000132' (+100.0%)
+  ~z-ai/glm-flash-latest
+     completion: '0.000000184' -> '0.0000006' (+226.1%)
+     input_cache_read: '0.000000041' -> '0.00000002' (-51.2%)
+     prompt: '0.000000042' -> '0.00000011' (+161.9%)
+numeric rows: 11 field-only rows: 0
+
+OTHER FIELD CHANGES: 3
+   ('google/gemma-3-4b-it', 'top_provider.max_completion_tokens', 16384, 117964)
+   ('minimax/minimax-m4', 'top_provider.context_length', 1000000, 1048576)
+   ('minimax/minimax-m4', 'top_provider.max_completion_tokens', 524288, 943718)
+NEW anthropic/claude-opus-5.6 | name: Anthropic: Claude Opus 5.6 | created: 2026-12-21 18:22 UTC | $ 0.000004 0.00002 | ctx 1000000 | ow False
+NEW anthropic/claude-sonnet-5.6 | name: Anthropic: Claude Sonnet 5.6 | created: 2026-12-21 18:22 UTC | $ 0.000002 0.00001 | ctx 1000000 | ow False
+NEW moonshotai/kimi-k3.1-pro:tee | name: MoonshotAI: Kimi K3.1 Pro (TEE) | created: 2026-10-23 17:56 UTC | $ 0.000004 0.00002 | ctx 1048576 | ow True
+NEW openai/gpt-6.2-cyber | name: OpenAI: GPT-6.2 Cyber | created: 2026-12-21 21:25 UTC | $ 0.00004 0.0002 | ctx 1050000 | ow False
+NEW subquadratic/subq-savant-1.5 | name: Subquadratic: SubQ Savant 1.5 | created: 2026-12-21 16:14 UTC | $ 0.00000005 0.00000025 | ctx 4194304 | ow False
+NEW z-ai/glm-5.3:tee | name: Z.ai: GLM 5.3 (TEE) | created: 2026-08-18 20:57 UTC | $ 0.0000018 0.00000575 | ctx 1048576 | ow True
+NEW ~moonshotai/kimi-pro-latest:tee | name: MoonshotAI: Kimi Pro Latest (TEE) | created: 2026-11-30 14:10 UTC | $ 0.000004 0.00002 | ctx 1048576 | ow False
+NEW ~z-ai/glm-latest:tee | name: Z.ai: GLM Latest (TEE) | created: 2026-08-19 14:50 UTC | $ 0.0000018 0.00000575 | ctx 1048576 | ow False

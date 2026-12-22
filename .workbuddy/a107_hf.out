@@ -1,0 +1,345 @@
+missing: []
+27 units dl 4373577 -> 4444056 (+70479) | likes 35037 -> 35391 (+354)
+dl up/down/flat 10 2 15
+likes up/flat/down 12 14 1
+
+ALL 27 sorted:
+  ternary          prism-ml/Ternary-Bonsai-2.5-27B-GGUF           dl   1956883 ->   1987024 ( +30141)  likes  1736 ->  1742 (   +6)  2026-11-24T21:12
+  qwen4_35b        Qwen/Qwen4-35B-A3B                             dl    439362 ->    455790 ( +16428)  likes 10981 -> 11152 ( +171)  2026-12-08T06:25
+  minicpm5_gguf    openbmb/MiniCPM5-15B-A2.5B-GGUF                dl    345750 ->    358249 ( +12499)  likes   433 ->   434 (   +1)  2026-12-14T09:02
+  qwen4_35bfp8     Qwen/Qwen4-35B-A3B-FP8                         dl    449286 ->    456751 (  +7465)  likes  1135 ->  1145 (  +10)  2026-12-08T06:26
+  kimi31           moonshotai/Kimi-K3.1-Pro                       dl    184479 ->    187819 (  +3340)  likes  2478 ->  2518 (  +40)  2026-12-17T06:50
+  unlimited_svg    baidu/Unlimited-SVG                            dl     57131 ->     59313 (  +2182)  likes  3542 ->  3582 (  +40)  2026-12-16T07:41
+  ergo             Amazon-FMR/Ergo                                dl     75242 ->     76954 (  +1712)  likes  3385 ->  3420 (  +35)  2026-12-04T03:30
+  ernie_prev       baidu/ERNIE-5.5-Flash-Preview                  dl     29045 ->     29429 (   +384)  likes   436 ->   438 (   +2)  2026-12-07T02:36
+  hy4              tencent/Hy4                                    dl     14971 ->     15064 (    +93)  likes   203 ->   202 (   -1)  2026-11-26T07:14
+  ernie_fp8        baidu/ERNIE-5.5-Flash-Preview-FP8              dl      3182 ->      3248 (    +66)  likes    21 ->    21 (   +0)  2026-11-24T07:19
+  ergo_bf16        Amazon-FMR/Ergo-bf16                           dl      9207 ->      9207 (     +0)  likes   155 ->   155 (   +0)  2026-12-02T17:57
+  ergo_mxfp8       Amazon-FMR/Ergo-mxfp8                          dl      8505 ->      8505 (     +0)  likes    46 ->    46 (   +0)  2026-12-02T17:56
+  ernie_base       baidu/ERNIE-5.5-Flash-Base                     dl      5708 ->      5708 (     +0)  likes   317 ->   317 (   +0)  2026-11-05T06:33
+  ernie_basebf16   baidu/ERNIE-5.5-Flash-Base-BF16                dl      3355 ->      3355 (     +0)  likes    50 ->    50 (   +0)  2026-11-05T06:37
+  ernie_bf16       baidu/ERNIE-5.5-Flash-Preview-BF16             dl      6067 ->      6067 (     +0)  likes    18 ->    18 (   +0)  2026-11-24T07:20
+  hy4_base         tencent/Hy4-base                               dl      2192 ->      2192 (     +0)  likes    13 ->    13 (   +0)  2026-12-10T14:18
+  hy4_fbase        tencent/Hy4-flash-base                         dl      3276 ->      3276 (     +0)  likes    28 ->    28 (   +0)  2026-12-10T14:18
+  hy4_fp8          tencent/Hy4-flash-FP8                          dl      4074 ->      4074 (     +0)  likes    28 ->    28 (   +0)  2026-11-26T07:45
+  longcat20        meituan-longcat/LongCat-2.0                    dl      1780 ->      1780 (     +0)  likes   284 ->   284 (   +0)  2026-07-08T06:29
+  longcat25        meituan-longcat/LongCat-2.5                    dl      4264 ->      4264 (     +0)  likes   144 ->   145 (   +1)  2026-11-10T07:28
+  lumine2          LumineResearch/Lumine2                         dl     16219 ->     16219 (     +0)  likes  1037 ->  1037 (   +0)  2026-12-02T05:56
+  ming             inclusionAI/Ming-Image-0.2-Design              dl      6536 ->      6536 (     +0)  likes   530 ->   530 (   +0)  2026-12-01T13:36
+  minicpm5         openbmb/MiniCPM5-15B-A2.5B                     dl    112009 ->    112009 (     +0)  likes  1411 ->  1412 (   +1)  2026-12-14T08:52
+  phai_m1          PhaiModelLab/Phai-M1                           dl     12429 ->     12429 (     +0)  likes    19 ->    19 (   +0)  2026-11-27T00:21
+  xing41           XingChen-AGI/Xing4.1-Preview                   dl     20352 ->     20352 (     +0)  likes  1287 ->  1287 (   +0)  2026-11-30T10:09
+  hy4_flash        tencent/Hy4-flash                              dl     29982 ->     29504 (   -478)  likes   621 ->   623 (   +2)  2026-11-26T07:45
+  inkling_mini     thinkingmachines/Inkling-2-Mini                dl    572291 ->    568938 (  -3353)  likes  4699 ->  4745 (  +46)  2026-12-11T22:01
+
+OTHERS:
+  [deepseek1214] deepseek-ai/DeepSeek-V4.1-Flash-1214 dl 134345 likes 4586 lm 2026-12-14T15:00 cr 2026-12-12T15:40 files 85 st 763205315794 lic mit gated False pipe image-text-to-text
+  [muse_glimmer] meta-models/Muse-Glimmer-1.5-30B dl 24309 likes 1370 lm 2026-12-18T21:19 cr 2026-12-10T21:32 files 24 st 29776626688 lic apache-2.0 gated False pipe image-text-to-text
+  [intellect4] PrimeIntellect/INTELLECT-4 dl 1099 likes 171 lm 2026-12-22T07:29 cr 2026-12-18T04:49 files 55 st 284334567511 lic mit gated False pipe text-generation
+  [intellect4_bf16] PrimeIntellect/INTELLECT-4-BF16 dl 192 likes 4 lm 2026-12-22T07:29 cr 2026-12-19T01:22 files 55 st 284334567511 lic mit gated False pipe text-generation
+  [nexic] nex-agi/Nex-IC dl 210 likes 10 lm 2026-12-17T01:19 cr 2026-12-14T15:12 files 68 st 748979953264 lic mit gated False pipe image-text-to-text
+  [nexic_flash] nex-agi/Nex-IC-Flash dl 107 likes 10 lm 2026-12-16T08:57 cr 2026-12-14T15:12 files 135 st 179999981459 lic other gated False pipe image-text-to-text
+  [nvidia_cascade] MISSING
+  [mistralai_NemoChonk-Nano-95B-A7B-Preview] mistralai/NemoChonk-Nano-95B-A7B-Preview dl 24547 likes 2274 lm 2026-12-21T09:41 cr 2026-12-16T13:29 files 10 st None lic other gated False pipe image-text-to-text
+  [mistralai_NemoChonk-Flash-422B-A24B-Preview] mistralai/NemoChonk-Flash-422B-A24B-Preview dl 6537 likes 829 lm 2026-12-18T17:04 cr 2026-12-16T13:27 files 19 st None lic other gated False pipe image-text-to-text
+  [google_embeddinggemma-biomed] google/embeddinggemma-biomed dl 1588 likes 284 lm 2026-12-17T16:52 cr 2026-11-20T23:42 files 16 st 744371512 lic other gated auto pipe feature-extraction
+  [litert-community_embeddinggemma-biomed-740m-litert-lm] litert-community/embeddinggemma-biomed-740m-litert-lm dl 36 likes 4 lm 2026-12-17T16:57 cr 2026-12-16T03:30 files 5 st None lic other gated auto pipe feature-extraction
+  [ggml-org_embeddinggemma-biomed-GGUF] ggml-org/embeddinggemma-biomed-GGUF dl 3044 likes 3 lm 2026-12-17T12:29 cr 2026-12-17T12:28 files 6 st None lic other gated False pipe feature-extraction
+  [hydra1flash] perplexity-ai/hydra-1-flash dl 1348 likes 284 lm 2026-12-16T16:36 cr 2026-12-15T21:06 files 74 st 321323031390 lic mit gated False pipe text-generation
+  [nvfp4_qwen4] nvidia/Qwen4-35B-A3B-NVFP4 dl 11685 likes 371 lm 2026-12-17T18:49 cr 2026-12-14T20:00 files 27 st 39858509681 lic apache-2.0 gated False pipe text-generation
+  [ergo_nvfp4] nvidia/Amazon-FMR-Ergo-NVFP4 dl 495 likes 8 lm 2026-12-11T20:37 cr 2026-12-11T19:48 files 46 st 632030853888 lic other gated False pipe text-generation
+  [xingvl2] XingChen-AGI/Xing-VL2.0-Decision-20261215 dl 34 likes 0 lm 2026-12-15T12:30 cr 2026-12-15T12:16 files 48 st 26085330160 lic apache-2.0 gated False pipe zero-shot-classification
+  [livoice] tencent/LIVoice-Simul-4B dl 238 likes 23 lm 2026-12-17T09:22 cr 2026-12-14T11:42 files 27 st 6318465280 lic apache-2.0 gated auto pipe audio-to-audio
+  [inkling2mini] thinkingmachines/Inkling-2-Mini-Base dl 12918 likes 669 lm 2026-12-11T18:16 cr 2026-12-09T21:59 files 12 st 26388646440 lic apache-2.0 gated False pipe image-text-to-text
+  [touchanything] PHANES-AI/TouchAnything-v2 dl 0 likes 5 lm 2026-12-21T15:02 cr 2026-12-07T11:39 files 8 st None lic other gated False pipe robotics
+  [touchwam_wiki] PHANES-AI/TouchWAM-Pretrain dl 156 likes 12 lm 2026-12-21T15:02 cr 2026-12-03T10:25 files 15 st 12461175348 lic cc-by-nc-4.0 gated False pipe robotics
+NONMODEL hf_muse_ember.json <class 'list'>
+  [muse_ember] MISSING
+
+GGUF 106 n 200 dl 122226780 likes 25258
+GGUF 107 n 200 dl 122154023 likes 25807
+ in/out/keep 21 21 179
+ common_delta 18884 in_dl 323876 out_dl 415517 check -72757 -72757
+ in top: [(96608, 'RTorney/Qwen4-35B-A3B-Tarkh-Mobile-GGUF'), (85518, 'Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF'), (39191, 'mrfakename/Qwen4-35B-A3B-abliterated-GGUF'), (33818, 'OS-Software/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-GGUF'), (22703, 'heterodoxin/qwen4-35b-a3b-uncensored-gguf'), (7936, 'grapeV-ai/Qwen4-35B-A3B-PLE-GGUF'), (7535, 'mradermacher/Mubit-Qwen4-35B-A3B-CodeSec-REAP-50pct-i1-GGUF'), (5865, 'Xylolabs/Qwen4-35B-A3B-GSQ-RCO-GGUF')]
+ out top: [(144878, 'dmognie/Qwen4-35B-A3B-OBLITERATED-GGUF'), (85518, 'Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF'), (65278, 'lethalbeats/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-Strata-GGUF'), (18336, 'mradermacher/Qwen4-35B-A3B-Heavy-Deckard-UNCENSORED-Turbo-Brilliance-2.0-200x-i1-GGUF'), (16714, 'mradermacher/Swift-Qwen4-35B-A3B-Uncensored-Heretic-i1-GGUF'), (11928, 'mradermacher/Qwen4-35B-A3B-Unbound-Styletune-i1-GGUF'), (9010, 'Kriicky/Qwen4-35B-A3B-LlamAmpere-3090-OpenUncensored-ATX-GGUF'), (8981, 'DmitryDB/Qwen4-35B-A3B-Cyber-MTP-GGUF')]
+ unsloth107: [('unsloth/Qwen4-35B-A3B-GGUF', 40032138, 4565)]
+ top5: [(40032138, 'unsloth/Qwen4-35B-A3B-GGUF'), (16469910, 'AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF'), (9687257, 'SC117/Qwen4-35B-A3B-abliterated-UD-GGUF'), (8373956, 'OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF'), (6395718, 'ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF'), (5421472, 'synthetic0x/Qwen4-35B-A3B-Heretic-GGUF')]
+
+LIST author_meta_models n=14
+    meta-models/Muse-Glimmer-1.5-30B 24309 1353 2026-12-10T21:32
+    meta-models/Muse-Glimmer-1.5-30B-GGUF 934142 344 2026-12-10T21:32
+    meta-models/Muse-Glimmer-1.5-30B-NVFP4 13382 248 2026-12-10T21:32
+    meta-models/Muse-Glimmer-30B 154263 2202 2026-08-09T17:51
+    meta-models/Muse-Glimmer-1.5-30B-INT4 4092 48 2026-12-10T21:32
+    meta-models/Muse-Glimmer-1.5-30B-assistant 14327 21 2026-12-10T21:32
+    meta-models/Muse-Glimmer-1.5-30B-ExecuTorch 84868 18 2026-12-10T21:32
+    meta-models/Muse-Spark-Open-816B-A42B 8937 783 2026-09-15T19:23
+    meta-models/Muse-Glimmer-1.5-30B-INT4-assistant 2225 11 2026-12-10T21:32
+    meta-models/Muse-Glimmer-1.5-30B-NVFP4-assistant 7116 11 2026-12-10T21:32
+    meta-models/Muse-Glimmer-30B-GGUF 177743 374 2026-08-09T17:54
+    meta-models/Muse-Spark-Open-816B-A42B-NVFP4 132971 277 2026-09-15T19:23
+    meta-models/Muse-Glimmer-30B-assistant 5804 87 2026-08-09T17:55
+    meta-models/Muse-Glimmer-30B-ExecuTorch-PTE 2290 46 2026-08-10T04:44
+
+LIST author_primeintellect n=30
+    PrimeIntellect/INTELLECT-4 1099 171 2026-12-18T04:49
+    PrimeIntellect/INTELLECT-4-BF16 192 4 2026-12-19T01:22
+    PrimeIntellect/llama-14m-fresh 116 1 2024-06-07T09:14
+    PrimeIntellect/llama-150m-fresh 813 1 2024-06-07T14:55
+    PrimeIntellect/llama-60m-fresh 116 1 2024-06-13T10:27
+    PrimeIntellect/llama-1b-fresh 191 3 2024-06-13T11:20
+    PrimeIntellect/Meta-Llama-3-70B-Instruct 118 0 2024-07-10T00:05
+    PrimeIntellect/Meta-Llama-3.1-405B-Instruct-FP8 2704 0 2024-07-23T20:28
+    PrimeIntellect/Meta-Llama-3.1-8B-Instruct-FP8 115 0 2024-07-23T21:30
+    PrimeIntellect/Meta-Llama-3.1-70B-Instruct-FP8 114 0 2024-07-30T10:58
+    PrimeIntellect/INTELLECT-1-step-17000 115 1 2024-10-19T00:52
+    PrimeIntellect/Meta-Llama-3-8B 95 0 2024-10-26T00:03
+    PrimeIntellect/INTELLECT-1-fp32 109 1 2024-11-22T16:09
+    PrimeIntellect/INTELLECT-1-step-28600 107 1 2024-11-28T08:43
+
+LIST author_nex_agi n=21
+    nex-agi/Nex-IC-Flash 107 10 2026-12-14T15:12
+    nex-agi/Nex-IC 210 10 2026-12-14T15:12
+    nex-agi/Nex-N3-266B-Base 1481 30 2026-12-06T07:49
+    nex-agi/internlm3-8B-Nex-N1 72 15 2025-11-17T07:05
+    nex-agi/Qwen3-32B-Nex-N1 60 15 2025-11-17T07:13
+    nex-agi/Qwen3-30B-A3B-Nex-N1 51 16 2025-11-17T07:14
+    nex-agi/DeepSeek-V3.1-Nex-N1 164 47 2025-11-18T14:20
+    nex-agi/SGLANG-EAGLE3-Qwen3-32B-Nex-N1 34 7 2025-12-22T09:19
+    nex-agi/SGLANG-EAGLE3-Qwen3-30B-A3B-Nex-N1 53 4 2025-12-22T09:25
+    nex-agi/DeepSeek-V3.1-Nex-N1.1 141 5 2026-01-23T09:10
+    nex-agi/Nex-N2-Pro 744 372 2026-06-03T03:15
+    nex-agi/Nex-N2-mini 662 310 2026-06-04T04:59
+    nex-agi/Nex-N2-Pro-fp8 97 18 2026-06-10T08:03
+    nex-agi/Nex-N2-Mini-NVFP4 26 2 2026-08-12T08:30
+
+LIST author_mistralai n=25
+    mistralai/NemoChonk-Nano-95B-A7B-Preview 24547 2257 2026-12-16T13:29
+    mistralai/NemoChonk-Flash-422B-A24B-Preview 6537 828 2026-12-16T13:27
+    mistralai/Mistral-Multimodal-Embed-1B 27495 919 2026-11-18T10:39
+    mistralai/Mistral-Large-4-1T-A52B-NVFP4 2439 82 2026-10-15T19:09
+    mistralai/Timestral-123M 7498 44 2026-10-14T17:51
+    mistralai/Timestral-28M 18082 56 2026-10-14T17:50
+    mistralai/Timestral-5M 9005 94 2026-10-14T13:41
+    mistralai/Timestral-209M 27186 493 2026-10-14T08:52
+    mistralai/LIDstral-Arabic 179 20 2026-10-08T11:37
+    mistralai/Voxtral-Mini-4B-Realtime-Arabic 3946 61 2026-10-08T11:36
+    mistralai/Mistral-Large-4-1T-A52B 695298 1696 2026-09-30T18:35
+    mistralai/Shieldstral-1.0-3B 27101 293 2026-07-16T10:24
+    mistralai/Leanstral-1.5-119B-A6B 1229 232 2026-07-01T16:43
+    mistralai/Mistral-Medium-3.5-128B-EAGLE 859 69 2026-04-27T13:35
+
+LIST author_tmlab n=11
+    thinkingmachines/Inkling-2-Mini-Base 12918 665 2026-12-09T21:59
+    thinkingmachines/TML-d24-varloop-research 21610 138 2026-11-18T21:23
+    thinkingmachines/Inkling-2-Mini 568938 4733 2026-11-17T00:26
+    thinkingmachines/Inkling-2-Small-MXFP8 5793 28 2026-11-04T19:51
+    thinkingmachines/Inkling-2-Small 227853 762 2026-11-04T19:51
+    thinkingmachines/Inkling-Small-NVFP4 85071 99 2026-07-27T22:34
+    thinkingmachines/Inkling-Small 105900 427 2026-07-27T22:33
+    thinkingmachines/Inkling-NVFP4 89906 106 2026-07-14T13:23
+    thinkingmachines/Inkling 129802 1898 2026-07-14T13:23
+    thinkingmachines/meta-llama-3-instruct-tokenizer 0 5 2025-12-29T23:10
+    thinkingmachines/meta-llama-3-tokenizer 0 4 2025-12-02T18:52
+
+LIST author_baidu n=43
+    baidu/Unlimited-SVG 59313 3582 2026-11-25T03:40
+    baidu/Unlimited-OCR 3216518 4988 2026-06-19T09:40
+    baidu/Unlimited-OCR-2 679042 755 2026-10-26T03:57
+    baidu/ERNIE-5.5-Flash-Preview 29429 438 2026-11-23T09:00
+    baidu/ERNIE-4.5-21B-A3B-PT 25143 171 2025-06-28T06:13
+    baidu/Qianfan-OCR 15077 883 2026-03-18T07:48
+    baidu/ERNIE-Image-Turbo 1622 343 2026-04-02T10:57
+    baidu/ERNIE-4.5-300B-A47B-Paddle 589 15 2025-06-28T03:46
+    baidu/ERNIE-4.5-VL-28B-A3B-Paddle 310 33 2025-06-28T04:25
+    baidu/ERNIE-4.5-VL-28B-A3B-Base-Paddle 872 21 2025-06-28T05:21
+    baidu/ERNIE-4.5-300B-A47B-Base-PT 409 41 2025-06-28T05:37
+    baidu/ERNIE-4.5-300B-A47B-PT 2977 72 2025-06-28T05:38
+    baidu/ERNIE-4.5-VL-424B-A47B-Base-PT 315 89 2025-06-28T05:49
+    baidu/ERNIE-4.5-VL-424B-A47B-PT 681 101 2025-06-28T05:49
+
+LIST author_qwen n=40
+    Qwen/Qwen4-35B-A3B-FP8 456751 1144 2026-12-03T02:46
+    Qwen/Qwen4-35B-A3B 455790 11140 2026-12-03T02:45
+    Qwen/Qwen-Image-2.1-Turbo 34451 1129 2026-10-09T04:50
+    Qwen/Qwen-Image-2.1-PE-I2I 7984 74 2026-09-20T08:46
+    Qwen/Qwen-Image-2.1-PE-T2I 6304 74 2026-09-20T08:45
+    Qwen/Qwen-Image-2.1 356152 3871 2026-09-14T03:47
+    Qwen/Qwen-Drive-1.0-4B 6914 240 2026-08-27T08:14
+    Qwen/Qwen3.8-Flash-Next-FP8 263371 340 2026-08-24T08:25
+    Qwen/Qwen3.8-Flash-Next 226879 7546 2026-08-24T08:24
+    Qwen/Qwen3.8-27B-FP8 3359146 971 2026-08-13T08:01
+    Qwen/Qwen3.8-2.4T-A95B 25277 1406 2026-08-08T01:50
+    Qwen/Qwen3.8-2.4T-A95B-FP8 6211 254 2026-08-08T01:49
+    Qwen/Qwen3.8-27B 3380983 21614 2026-08-05T08:22
+    Qwen/Qwen3-ForcedAligner-0.6B-hf 51727 44 2026-06-26T08:42
+
+LIST author_tencent n=25
+    tencent/Qwen4-35B-A3B-DSpine2-b8 4533 26 2026-12-17T11:44
+    tencent/LIVoice-Simul-4B 238 23 2026-12-14T11:42
+    tencent/WePocketModel1.0-2B-MLX-4bit 3715 1 2026-12-09T09:34
+    tencent/WeMM-Embedding-9B-GGUF 2152 1 2026-12-07T10:44
+    tencent/WeMM-Embedding-4B-GGUF 1341 1 2026-12-07T10:44
+    tencent/WeMM-Embedding-2B-GGUF 1859 1 2026-12-07T10:44
+    tencent/WeMM-Embedding-Omni-35B-A3B-GGUF 54107 1 2026-12-07T10:43
+    tencent/WeMM-Embedding-Omni-9B-GGUF 3742 1 2026-12-07T10:43
+    tencent/WeMM-Embedding-Omni-5B-GGUF 3397 1 2026-12-07T10:43
+    tencent/WeMM-Embedding-Omni-3B-GGUF 2393 3 2026-12-07T10:43
+    tencent/WeMM-Embedding-Omni-0.9B-GGUF 10648 6 2026-12-07T10:43
+    tencent/WeMM-Embedding-Omni-35B-A3B-FP8 360 1 2026-12-07T10:42
+    tencent/WeMM-Embedding-Omni-9B-FP8 4807 2 2026-12-07T10:42
+    tencent/WeMM-Embedding-Omni-5B-FP8 333 1 2026-12-07T10:42
+
+LIST author_nvidia n=25
+    nvidia/Nemotron-Labs-Cascade-3-30B-A3B 7907 765 2026-12-18T05:31
+    nvidia/Qwen4-35B-A3B-FP4-Local 19 5 2026-12-16T03:50
+    nvidia/Qwen4-35B-A3B-NVFP4 11685 371 2026-12-14T20:00
+    nvidia/scenefields 0 8 2026-12-12T20:37
+    nvidia/EgoHand-v2-EA 0 4 2026-12-11T20:41
+    nvidia/Amazon-FMR-Ergo-NVFP4 495 8 2026-12-11T19:48
+    nvidia/NV-KERMT-70M-v2-1 0 3 2026-12-11T19:13
+    nvidia/DenseReward 0 6 2026-12-08T21:25
+    nvidia/failure-gen-yam-bimanual-inference 0 2 2026-12-03T22:44
+    nvidia/asenavln-4b 3728 1 2026-12-02T18:48
+    nvidia/Alpamayo2-Edge-Robotics 4132 83 2026-11-30T17:35
+    nvidia/MiniMax-H3-FP8 0 3 2026-11-25T17:37
+    nvidia/MiniMax-H3-NVFP4 1 35 2026-11-25T17:36
+    nvidia/CodonFM-Encodon-5B-CDWT-v1 2926 9 2026-11-25T02:17
+
+LIST author_moonshot n=15
+    moonshotai/Kimi-K3.1-Pro 187819 2518 2026-11-02T04:13
+    moonshotai/Kimi-K3 341262 11910 2026-06-13T06:42
+    moonshotai/Kimi-K2.7-Code 69600 1420 2026-06-11T07:51
+    moonshotai/Kimi-K2.6 120338 1632 2026-04-14T04:23
+    moonshotai/Kimi-K2.5 231222 2580 2026-01-01T06:06
+    moonshotai/Kimi-K2-Thinking 43255 1720 2025-11-04T08:25
+    moonshotai/Kimi-Linear-48B-A3B-Base 6591 87 2025-10-30T12:39
+    moonshotai/Kimi-Linear-48B-A3B-Instruct 25940 621 2025-10-30T12:37
+    moonshotai/Kimi-K2-Instruct-0905 13381 778 2025-09-03T03:34
+    moonshotai/Kimi-K2-Instruct 154197 2372 2025-07-11T00:55
+    moonshotai/Kimi-K2-Base 12335 306 2025-07-03T12:49
+    moonshotai/Kimi-VL-A3B-Thinking-2506 17588 393 2025-06-21T09:40
+    moonshotai/Kimi-Dev-72B 4119 392 2025-06-16T11:40
+    moonshotai/Kimi-Audio-7B 858 101 2025-04-25T12:22
+
+LIST author_deepseek n=15
+    deepseek-ai/DeepSeek-V4.1-Flash-1214 134345 4558 2026-12-12T15:40
+    deepseek-ai/DeepSeek-V4.1-Flash-1017 457052 6107 2026-10-17T02:40
+    deepseek-ai/DeepSeek-V4.1-Flash 524506 5220 2026-09-10T02:17
+    deepseek-ai/DeepSeek-V4-Flash-Vision-Exp 30432 907 2026-08-31T06:16
+    deepseek-ai/DeepSeek-V4-Pro-0813 37776 877 2026-08-13T03:05
+    deepseek-ai/DeepSeek-V4-Flash-0731 819416 3950 2026-07-31T07:30
+    deepseek-ai/eagle3_gemma4_12b_ttt7 1271 14 2026-06-28T12:37
+    deepseek-ai/eagle3_qwen3_14b_ttt7 1365 4 2026-06-28T12:36
+    deepseek-ai/eagle3_qwen3_8b_ttt7 1828 3 2026-06-28T12:35
+    deepseek-ai/eagle3_qwen3_4b_ttt7 1920 4 2026-06-28T12:34
+    deepseek-ai/dflash_gemma4_12b_block7 1171 8 2026-06-28T12:33
+    deepseek-ai/dflash_qwen3_14b_block7 425 6 2026-06-28T12:31
+    deepseek-ai/dflash_qwen3_8b_block7 721 5 2026-06-28T12:30
+    deepseek-ai/dflash_qwen3_4b_block7 3553 3 2026-06-28T12:29
+
+LIST author_minimax n=20
+    MiniMaxAI/MiniMax-H3-Image-PE 5241 106 2026-11-08T15:35
+    MiniMaxAI/MiniMax-H3-Image 937980 1677 2026-11-03T06:34
+    MiniMaxAI/MiniMax-M3.1-Flash 63708 597 2026-10-17T06:37
+    MiniMaxAI/MiniMax-Music3 5880 1575 2026-08-07T12:23
+    MiniMaxAI/MiniMax-H3 6902210 7595 2026-07-28T10:45
+    MiniMaxAI/MiniMax-M3-MXFP8 75752 66 2026-06-02T07:50
+    MiniMaxAI/MiniMax-M3 311506 1333 2026-06-02T07:49
+    MiniMaxAI/MiniMax-M2.7 88802 1251 2026-04-09T03:37
+    MiniMaxAI/MiniMax-M2.5 115273 1395 2026-02-12T06:05
+    MiniMaxAI/MiniMax-M2.1 11880 1261 2025-12-20T05:45
+    MiniMaxAI/VTP-Large-f16d64 3493 22 2025-12-16T05:27
+    MiniMaxAI/VTP-Base-f16d64 1245 20 2025-12-16T05:25
+    MiniMaxAI/VTP-Small-f16d64 1282 14 2025-12-16T05:06
+    MiniMaxAI/MiniMax-M2 91957 1502 2025-10-22T13:45
+
+LIST author_xingchen n=18
+    XingChen-AGI/TeleOCR 9869 596 2026-08-14T06:15
+    XingChen-AGI/Xing4.0-29B-A4B 2901 676 2026-09-16T06:44
+    XingChen-AGI/Xing4.0-29B-A4B-FP8 177 97 2026-09-16T11:19
+    XingChen-AGI/Xing4.0-29B-A4B-GGUF 5895 140 2026-09-16T13:23
+    XingChen-AGI/Xing4.0-29B-Intent 509 59 2026-10-15T05:54
+    XingChen-AGI/Xing4.0-29B-Intent-FP8 56 5 2026-10-15T05:56
+    XingChen-AGI/Xing4.0-29B-Intent-GGUF 648 7 2026-10-16T01:46
+    XingChen-AGI/Xing4.0-29B-A4B-w8a8 188 6 2026-10-16T06:52
+    XingChen-AGI/Xing4.1-Preview-FP8 667 2 2026-11-23T02:23
+    XingChen-AGI/Xing4.1-Preview-NVFP4 30474 278 2026-11-23T02:46
+    XingChen-AGI/Xing-Audio-TTSJudge 0 0 2026-11-24T01:43
+    XingChen-AGI/Xing-Audio-NVVASR 90 0 2026-11-24T03:30
+    XingChen-AGI/Xing-Audio-UniFrontEnd 0 0 2026-11-24T03:38
+    XingChen-AGI/Xing-Audio-DialectASR 0 2 2026-11-24T06:53
+
+LIST author_sii n=0
+
+LIST phanes_author n=5
+    PHANES-AI/TouchWAM-Pretrain 156 12 2026-12-03T10:25
+    PHANES-AI/TouchWAM-DexJoCo-VA 110 4 2026-12-04T04:32
+    PHANES-AI/TouchWAM-HandsOn 84 2 2026-12-04T05:22
+    PHANES-AI/TouchWAM-UniVTAC 0 3 2026-12-04T05:44
+    PHANES-AI/TouchAnything-v2 0 5 2026-12-07T11:39
+
+LIST muse_gguf n=30
+    meta-models/Muse-Glimmer-1.5-30B 24309 1370 2026-12-10T21:32
+    unsloth/Muse-Glimmer-1.5-30B-GGUF 1540448 667 2026-12-18T22:10
+    AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF 1335499 731 2026-12-18T22:33
+    meta-models/Muse-Glimmer-1.5-30B-GGUF 934142 347 2026-12-10T21:32
+    meta-models/Muse-Glimmer-1.5-30B-NVFP4 13382 248 2026-12-10T21:32
+    ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF 0 131 2026-12-21T21:54
+    OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored 3108 244 2026-12-18T21:39
+    alesha-pro/Muse-Glimmer-1.5-30B-refusal-direction 7492 105 2026-12-19T04:24
+    Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF 129742 145 2026-12-19T17:27
+    aimlapi/Muse-Glimmer-1.5-30B-Uncensored-GGUF 18583 103 2026-12-19T12:26
+    meta-models/Muse-Glimmer-1.5-30B-INT4 4092 48 2026-12-10T21:32
+    OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED 23457 59 2026-12-20T00:57
+    florian862-art/Muse-Glimmer-1.5-30B-STQ-Basalt 10069 33 2026-12-20T09:32
+    AtomicChat/Muse-Glimmer-1.5-30B-GGUF 133558 34 2026-12-18T22:33
+
+NEW (created desc):
+    sharpluckyman/chroma-rce-poc-w06 0 0 2026-12-22T08:05 None
+    quyetnv98/PaddleOCR_v6_medium_vietnamese 0 0 2026-12-22T08:05 None
+    XyourfatherX/Lucy-Qwen3-8B-v1 0 0 2026-12-22T08:05 None
+    mradermacher/Qwen3.8-27B-OBLITERATEDCodexDemon-i1-GGUF 0 0 2026-12-22T08:04 None
+    lowkeybrisingr/ckpt-23a30611-trainer 0 0 2026-12-22T08:04 None
+    rolyfish/DeepSeek-V4.1-Flash-1214 0 0 2026-12-22T08:04 image-text-to-text
+    BricksDisplay/whisper-base-qnn 0 0 2026-12-22T08:04 None
+    lowkeybrisingr/ckpt-23a30611 0 0 2026-12-22T08:03 None
+    Lysandra999/Senik-Core-4B-Cotrain-v2-GGUF 0 0 2026-12-22T08:03 None
+    BricksDisplay/whisper-tiny-qnn 0 0 2026-12-22T08:03 automatic-speech-recognition
+    amitportal/nisar-tessera-v0.2 0 0 2026-12-22T08:02 feature-extraction
+    cylumi/Spaze42 0 0 2026-12-22T08:01 None
+    cylumi/aDDont 0 0 2026-12-22T08:01 None
+    Paultimate/Mistral-5-Nano-Bastet-Cal4Tier-512 0 0 2026-12-22T08:00 None
+    Scotland/Muse-Glimmer-1.5-30B-LLMRQ3 0 0 2026-12-22T08:00 text-generation
+    ggufvault/Dolphin3.0-Llama3.1-8B-i1-GGUF 0 0 2026-12-22T08:00 text-generation
+    Canstring/junk 0 0 2026-12-22T08:00 None
+    wpppj/Lyra-326M-Reproduction-Instruct 0 0 2026-12-22T08:00 text-generation
+    exaone-share/MyAwesomeModel-TestRepo 0 0 2026-12-22T07:59 feature-extraction
+    zubairH123/TrainGuard-v1 0 0 2026-12-22T07:59 None
+    Cisco1963/llmplasticity-en_zh_linear_8-rand-d0.005-c0.999-r0.5-s42 0 0 2026-12-22T07:58 None
+    lilypond/zils-mini-r2 0 0 2026-12-22T07:58 None
+    log-rwth-aachen/pretrain_269M_ZINC40_171k_stage2 0 0 2026-12-22T07:57 None
+    drbarsky/qwen4 0 0 2026-12-22T07:56 None
+    ggufvault/DeepHat-V1-7B-i1-GGUF 0 0 2026-12-22T07:56 text-generation
+
+TRENDING:
+    mistralai/NemoChonk-Nano-95B-A7B-Preview 24547 2242 2026-12-16
+    deepseek-ai/DeepSeek-V4.1-Flash-1214 134345 4560 2026-12-12
+    meta-models/Muse-Glimmer-1.5-30B 24309 1343 2026-12-10
+    Qwen/Qwen4-35B-A3B 455790 11131 2026-12-03
+    mistralai/NemoChonk-Flash-422B-A24B-Preview 6537 826 2026-12-16
+    nvidia/Nemotron-Labs-Cascade-3-30B-A3B 7907 750 2026-12-18
+    apple/FLiTo 0 776 2026-12-14
+    LoyalAI/loyal-6gb 302373 747 2026-12-16
+    unsloth/Muse-Glimmer-1.5-30B-GGUF 1540448 655 2026-12-18
+    AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 16469910 4637 2026-12-04
+    Lightricks/LTX-2.5 3497587 16698 2026-07-23
+    unsloth/Qwen4-35B-A3B-GGUF 40032138 4557 2026-12-03
+    AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF 1335499 719 2026-12-18
+    ACE-Music/ACE-Music-V1-Flash 12592 1335 2026-12-11
+    ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF 6395718 2631 2026-12-05
+    Sandflow/dust-research-v1-9b 3882 474 2026-12-04
+    unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF 2414194 418 2026-12-18
+    unsloth/DeepSeek-V4.1-Flash-1214-GGUF 1735781 595 2026-12-14
+    nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 4033 492 2026-11-12
+    GeneralReasoning/Relic-Y2K-20B-Chat 2119 387 2026-12-17
