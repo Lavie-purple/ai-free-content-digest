@@ -1,0 +1,76 @@
+C:\Users\lavie\WorkBuddy\automation-2026-09-14-00-49-15\.workbuddy\a108_or.py:56: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  cr = m.get("created"); d = datetime.datetime.utcfromtimestamp(cr).strftime("%Y-%m-%d %H:%M UTC") if cr else None
+107 488 108 488 in 4 out 4 keep 484
+IN: ['anthropic/claude-opus-5.6:batch', 'anthropic/claude-sonnet-5.6:batch', 'google/gemini-nano-banana-3:batch', 'particle-ai/particle-1:free']
+OUT: ['inclusionai/ling-3.0-flash', 'nousresearch/hermes-4-405b', 'nvidia/nemotron-3-nano-30b-a3b', 'scaledown/toolcall-fast:free']
+107 zero: 18 | :free: 14 | prompt0: 18 | :batch: 91 | :tee: 21
+107 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall-fast:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+108 zero: 18 | :free: 14 | prompt0: 18 | :batch: 94 | :tee: 21
+108 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'particle-ai/particle-1:free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+zero diff in/out: ['particle-ai/particle-1:free'] ['scaledown/toolcall-fast:free']
+free diff in/out: ['particle-ai/particle-1:free'] ['scaledown/toolcall-fast:free']
+
+PRICING CHANGED: 13
+  amazon/ergo-1.0:batch
+     completion: '0.00000125' -> '0.000001357' (+8.6%)
+     prompt: '0.0000004' -> '0.000000448' (+12.0%)
+  deepseek/deepseek-v4-pro-0813
+     completion: '0.00000396' -> '0.00000198' (-50.0%)
+     input_cache_read: '0.000000044' -> '0.000000022' (-50.0%)
+     prompt: '0.00000132' -> '0.00000066' (-50.0%)
+  deepseek/deepseek-v4.1-flash-1214
+     input_cache_read: '0.000000009' -> '0.000000012' (+33.3%)
+  deepseek/deepseek-v4.1-flash-1214:batch
+     completion: '0.000000182' -> '0.000000149' (-18.1%)
+     prompt: '0.000000045' -> '0.000000039' (-13.3%)
+  google/gemma-4-26b-a4b-it
+     completion: '0.000000225' -> '0.00000019125' (-15.0%)
+     input_cache_read: '0.0000000375' -> '0.000000031875' (-15.0%)
+     prompt: '0.000000075' -> '0.00000006375' (-15.0%)
+  meta/muse-ember
+     input_cache_write: None -> '0.000000125'
+     web_search: None -> '0.0025'
+  openai/gpt-5.6-sol
+     completion: '0.00003' -> '0.000033' (+10.0%)
+     input_cache_read: '0.0000005' -> '0.00000055' (+10.0%)
+     input_cache_write: '0.00000625' -> '0.000006875' (+10.0%)
+     overrides: [{'min_prompt_tokens': 272000, 'prompt': '0.00001', 'completion': '0.000045', 'input_cache_read': '0.000001', 'input_cache_write': '0.0000125'}] -> [{'min_prompt_tokens': 272000, 'prompt': '0.000011', 'completion': '0.0000495', 'input_cache_read': '0.0000011', 'input_cache_write': '0.00001375'}]
+     prompt: '0.000005' -> '0.0000055' (+10.0%)
+  qwen/qwen3-next-80b-a3b-instruct
+     input_cache_read: '0.00000007' -> None
+     prompt: '0.0000001' -> '0.00000009' (-10.0%)
+  qwen/qwen3.5-35b-a3b
+     completion: '0.00000075' -> '0.000001' (+33.3%)
+     input_cache_read: '0.0000000325' -> '0.00000005' (+53.8%)
+     prompt: '0.000000065' -> '0.00000015' (+130.8%)
+  z-ai/glm-5.3-flash
+     completion: '0.0000006' -> '0.00000025' (-58.3%)
+     input_cache_read: '0.00000002' -> '0.000000015' (-25.0%)
+     prompt: '0.00000011' -> '0.000000075' (-31.8%)
+  ~deepseek/deepseek-flash-latest
+     input_cache_read: '0.000000009' -> '0.000000012' (+33.3%)
+  ~deepseek/deepseek-pro-latest
+     completion: '0.00000396' -> '0.00000198' (-50.0%)
+     input_cache_read: '0.000000044' -> '0.000000022' (-50.0%)
+     prompt: '0.00000132' -> '0.00000066' (-50.0%)
+  ~z-ai/glm-flash-latest
+     completion: '0.0000006' -> '0.00000025' (-58.3%)
+     input_cache_read: '0.00000002' -> '0.000000015' (-25.0%)
+     prompt: '0.00000011' -> '0.000000075' (-31.8%)
+numeric rows: 12 field-only rows: 1
+
+OTHER FIELD CHANGES: 10
+   ('fireworks/ember-1', 'expiration_date', None, '2027-01-19')
+   ('meta/muse-ember', 'top_provider.max_completion_tokens', 524288, 943718)
+   ('meta/muse-ember', 'top_provider.is_moderated', False, True)
+   ('openai/gpt-5.6-sol', 'top_provider.is_moderated', True, False)
+   ('qwen/qwen3-next-80b-a3b-instruct', 'top_provider.max_completion_tokens', 235929, 16384)
+   ('qwen/qwen3.5-35b-a3b', 'top_provider.max_completion_tokens', 131072, 235929)
+   ('qwen/qwen3.8-2.4t-a95b', 'expiration_date', None, '2027-01-19')
+   ('qwen/qwen3.8-27b:tee', 'top_provider.max_completion_tokens', 65536, 235929)
+   ('z-ai/glm-5.3:free', 'expiration_date', None, '2027-01-07')
+   ('~z-ai/glm-latest:free', 'expiration_date', None, '2027-01-07')
+NEW anthropic/claude-opus-5.6:batch | name: Anthropic: Claude Opus 5.6 (batch) | created: 2026-12-21 18:22 UTC | $ 0.000002 0.00001 | ctx 1000000 | ow False
+NEW anthropic/claude-sonnet-5.6:batch | name: Anthropic: Claude Sonnet 5.6 (batch) | created: 2026-12-21 18:22 UTC | $ 0.000001 0.000005 | ctx 1000000 | ow False
+NEW google/gemini-nano-banana-3:batch | name: Google: Nano Banana 3 (batch) | created: 2026-12-08 17:02 UTC | $ 0.00000075 0.00000375 | ctx 131072 | ow False
+NEW particle-ai/particle-1:free | name: Particle AI: Particle-1 (free) | created: 2026-10-28 17:18 UTC | $ 0 0 | ctx 1048576 | ow False

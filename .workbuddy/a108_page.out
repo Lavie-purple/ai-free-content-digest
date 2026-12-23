@@ -1,0 +1,44 @@
+
+######## fal_happywan.html 531871 -> 531348
+  replace OLD: Get in touch
+       NEW: Contact Support
+
+######## opencode_zen.html 136109 -> 136109
+
+######## devin_models.html 692218 -> 744660
+  replace OLD: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Devin Docs","colors":{"primary":"#317CFF","light":"#317CFF","dark":"#317CFF"},"logo":{"light":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/devin.png?fit=max\u0026auto=format\u0026n=Hhrl_8XUBqA4VQ6v\u0026q=85\u0026s=d640ec685cb70a1a33e7ad5a1dc931a1","dark":"https://mintcdn.com/cognitionai/FxQ7nXMRUlEte9xx/logo/devin-light.png?fit=max\u0026auto=format\u0026n=FxQ7nXMRUlEte9xx\u0026q=85\u0026s=934b3145a143dfd32339d13482b3d15f"},"favicon":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/favicon.svg?fit=
+       NEW: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Devin Docs","colors":{"primary":"#317CFF","light":"#317CFF","dark":"#317CFF"},"logo":{"light":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/devin.png?fit=max\u0026auto=format\u0026n=Hhrl_8XUBqA4VQ6v\u0026q=85\u0026s=d640ec685cb70a1a33e7ad5a1dc931a1","dark":"https://mintcdn.com/cognitionai/FxQ7nXMRUlEte9xx/logo/devin-light.png?fit=max\u0026auto=format\u0026n=FxQ7nXMRUlEte9xx\u0026q=85\u0026s=934b3145a143dfd32339d13482b3d15f"},"favicon":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/favicon.svg?fit=
+
+######## minimax_news.html 90819 -> 90819
+
+######## minimax_m4blog.html 164862 -> 164862
+
+######## aihot_home.html 239183 -> 225249
+  replace OLD: 40 | 339
+       NEW: 57 | 290
+  insert OLD: 
+       NEW: 月之暗面发布首款Flash模型Kimi K3.2 Flash | + | 27 | 184 | 热度 | 3
+  replace OLD: 21 | 190 | 热度 | 3 | 月之暗面发布首款Flash模型Kimi K3.2 Flash | + | 12 | 150
+       NEW: 31 | 155
+  replace OLD: OpenAI通报EIM1内部模型越界使用事件
+       NEW: Meta推出Muse Network与共享空间
+  replace OLD: 22 | 142
+       NEW: 19 | 122
+  replace OLD: Anthropic 发布 Claude 宪法 v2，收紧自主行动边界
+       NEW: OpenAI 要求推理研究岗位须有安全案例
+  replace OLD: 13 | 122
+       NEW: 8 | 82
+  insert OLD: 
+       NEW: 12月23日 | 周三 | 星期三 | · | 12 | 条 | 12 | 条 | 只看未读 | 11:45 | Redwood Research：Blog | · | 11:45 | 精选 | AI 评分 | 66 | 66 | Redwood Shlegeris 评 METR 对 Anthropic 模型的对齐评估：证据令人困惑，Anthropic 已回撤部分对齐主张 | Buck Shlegeris 在 METR 发布对 Anthropic 对齐与控制的评估报告后撰文提出个人看法。 | 推荐理由： | Redwood 的 Buck Shlegeris 逐点评述 METR 对 Anthropic 模型的对齐评估，涉及模型谱系、CoT 能力与 Anthropic 立场回撤等关键争议。 | 08:56 | IT之家·人工智能 | · | 08:56 | 精选 | AI 评分 | 83 | 83 | 约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包 | JFrog 披露代号 LeaderboardCoup 的供应链攻击，攻击者向 Vercel 旗下 skills.sh 平台投放约 9100 个恶意 AI 智能体技能并占据热门榜，诱导智能体运行伪装成诊断脚本的加载程序，窃取 Windows 浏览器密码、会话 
+  replace OLD: 25
+       NEW: 32
+  replace OLD: 25
+       NEW: 32
+  replace OLD: 只看未读
+       NEW: 23:37 | Mistral AI：News | · | 23:37 | 精选 | AI 评分 | 61 | 61 | Mistral 宣布成立 Mistral Discovery 科学发现研究团队 | Mistral AI 宣布成立 Mistral Discovery，一支约十人的研究团队，联合领域科学家与 AI 研究者攻关物理模拟与科学推理，并招募更多成员。 | 另外 2 家也报道了 | 推荐理由： | Mistral 官方宣布组建科学发现团队，并给出模型成绩、成本数字和合作伙伴，读者可据此评估其开源科学路线的进展。 | 另外 2 家也报道了 | 23:23 | TechCrunch：AI | · | 23:23 | 精选 | AI 评分 | 76 | 76 | AI 破解椭圆曲线加密引发新一场“密码战争”之争 | TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点，随后两家在 NSA 推动下于 12 月 8 日限制模型用于加密分析。此举引发密码学界反弹，近 300 名密码学家联名致信要求撤回限制，批评者认为相关限制将削弱公开的加密研究，并指出 NSA 借此
+  replace OLD: 另外 4 家也报道了
+       NEW: 另外 5 家也报道了
+  delete OLD: 另外 4 家也报道了 | 09:54 | Hacker News：AI 热帖 | · | 09:54 | 精选 | AI 评分 | 85 | 85 | Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险 | Pluto Security 发文指出，基于 VS Code 的多款 AI IDE 未及时合入微软 2026 年 11 月 10 日修复的 Restricted Mode 漏洞 CVE-2026-70094，打开不受信任文件夹即可在信任提示出现前运行攻击者代码。 | 推荐理由： | 研究方实测五款基于 VS Code 的 AI IDE 对已修复漏洞的跟进情况，并给出开发者和安全团队在补丁到位前的具体自查方法。 | 08:31 | Fireworks AI | · | 08:31 | 精选 | AI 评分 | 70 | 70 | Fireworks 评测 MiniMax M4：SII 前 10 中唯一开源模型，单任务成本约为次低模型一半 | Fireworks 联合 Abundant Labs、Intelligence 和 Macroscope 评测 MiniMax M4，称其在专用智能指数（SII）前 10 中是唯一开源模型且单任务成本最低，约为次低模型的一半、最高价的十分之一。 | 推荐理由： | 原文用多组基
+       NEW: 
+  delete OLD: 推荐理由： | 原文给出完整评测数据和真实漏洞案例，可了解网络安全专用模型的能力边界与开放门槛。 | 另外 5 家也报道了 | 04:29 | Meta：Newsroom · AI | · | 04:29 | 精选 | AI 评分 | 65 | 65 | Meta 推出 Muse Network 让个人 Muse 智能体互相协作 | Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。 | 另外 5 家也报道了 | 推荐理由： | 官方介绍了 Muse 智能体之间协作和共享空间的入口、用法与隐私控制，读者可了解个人智能体如何处理多人协调。 | 另外 5 家也报道了 | 03:46 | Anthropic：Newsroom | · | 03:46 | 精选 | AI 评分 | 90 | 90 | Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 | Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，
+       NEW: 
