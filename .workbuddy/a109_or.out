@@ -1,0 +1,96 @@
+C:\Users\lavie\WorkBuddy\automation-2026-09-14-00-49-15\.workbuddy\a109_or.py:56: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  cr = m.get("created"); d = datetime.datetime.utcfromtimestamp(cr).strftime("%Y-%m-%d %H:%M UTC") if cr else None
+109 488 109 490 in 2 out 0 keep 488
+IN: ['scaledown/toolcall-fast', 'tencent/hy4.1-flash']
+OUT: []
+109 zero: 18 | :free: 14 | prompt0: 18 | :batch: 94 | :tee: 21
+109 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'particle-ai/particle-1:free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+109 zero: 18 | :free: 14 | prompt0: 18 | :batch: 94 | :tee: 21
+109 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'particle-ai/particle-1:free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+zero diff in/out: [] []
+free diff in/out: [] []
+
+PRICING CHANGED: 19
+  amazon/ergo-1.0:batch
+     completion: '0.000001357' -> '0.000001466' (+8.0%)
+     prompt: '0.000000448' -> '0.000000485' (+8.3%)
+  deepseek/deepseek-v4-flash-vision-exp
+     input_cache_read: '0.00000000686' -> '0.0000000069' (+0.6%)
+  deepseek/deepseek-v4-pro
+     completion: '0.0000015082' -> '0.0000015016' (-0.4%)
+     prompt: '0.000000888188' -> '0.00000089' (+0.2%)
+  deepseek/deepseek-v4.1-flash-1017
+     input_cache_read: '0.00000000294' -> '0.0000000029' (-1.4%)
+  deepseek/deepseek-v4.1-flash-1017:tee
+     completion: '0.0000012' -> '0.0000011' (-8.3%)
+     input_cache_read: '0.000000006' -> '0.0000000021' (-65.0%)
+     prompt: '0.0000003' -> '0.00000021' (-30.0%)
+  deepseek/deepseek-v4.1-flash-1214
+     completion: '0.00000046' -> '0.0000001' (-78.3%)
+     input_cache_read: '0.000000012' -> '0.000000018' (+50.0%)
+     prompt: '0.000000034' -> '0.00000002' (-41.2%)
+  deepseek/deepseek-v4.1-flash-1214:batch
+     completion: '0.000000149' -> '0.000000133' (-10.7%)
+     input_cache_read: '0.000000002' -> '0.000000001' (-50.0%)
+     prompt: '0.000000039' -> '0.000000035' (-10.3%)
+  deepseek/deepseek-v4.1-flash-1214:tee
+     completion: '0.0000014' -> '0.0000011' (-21.4%)
+     input_cache_read: '0.000000077' -> '0.0000000021' (-97.3%)
+     prompt: '0.00000055' -> '0.00000021' (-61.8%)
+  google/gemma-3-4b-it
+     completion: '0.00000005' -> '0.0000001' (+100.0%)
+     input_cache_read: '0.00000002' -> None
+     prompt: '0.00000004' -> '0.00000005' (+25.0%)
+  google/gemma-4-26b-a4b-it
+     completion: '0.00000019125' -> '0.000000225' (+17.6%)
+     input_cache_read: '0.000000031875' -> '0.0000000375' (+17.6%)
+     prompt: '0.00000006375' -> '0.000000075' (+17.6%)
+  juice/juice-1
+     completion: '0.0000176' -> '0.000022' (+25.0%)
+     prompt: '0.0000032' -> '0.000004' (+25.0%)
+  meta-llama/llama-3.1-8b-instruct
+     completion: '0.00000008' -> '0.00000004' (-50.0%)
+     input_cache_read: '0.000000025' -> None
+     prompt: '0.00000005' -> '0.00000002' (-60.0%)
+  meta/muse-ember
+     input_cache_write: '0.000000125' -> None
+     web_search: '0.0025' -> None
+  moonshotai/kimi-k3.1-pro
+     completion: '0.000008991' -> '0.000008' (-11.0%)
+     input_cache_read: '0.00000017205' -> '0.00000015' (-12.8%)
+     prompt: '0.0000002298' -> '0.0000003' (+30.5%)
+  qwen/qwen3.5-35b-a3b
+     prompt: '0.00000015' -> '0.00000014' (-6.7%)
+  tencent/hy4-flash
+     completion: '0.000000281' -> '0.0000001405' (-50.0%)
+     input_cache_read: '0.000000003' -> '0.0000000015' (-50.0%)
+     prompt: '0.00000007' -> '0.000000035' (-50.0%)
+  ~deepseek/deepseek-flash-latest
+     completion: '0.00000046' -> '0.0000001' (-78.3%)
+     input_cache_read: '0.000000012' -> '0.000000018' (+50.0%)
+     prompt: '0.000000034' -> '0.00000002' (-41.2%)
+  ~deepseek/deepseek-flash-latest:tee
+     completion: '0.0000014' -> '0.0000011' (-21.4%)
+     input_cache_read: '0.000000077' -> '0.0000000021' (-97.3%)
+     prompt: '0.00000055' -> '0.00000021' (-61.8%)
+  ~moonshotai/kimi-pro-latest
+     completion: '0.000008991' -> '0.000008' (-11.0%)
+     input_cache_read: '0.00000017205' -> '0.00000015' (-12.8%)
+     prompt: '0.0000002298' -> '0.0000003' (+30.5%)
+numeric rows: 18 field-only rows: 1
+
+OTHER FIELD CHANGES: 12
+   ('deepseek/deepseek-v4.1-flash-1017:tee', 'top_provider.max_completion_tokens', 943718, 65536)
+   ('deepseek/deepseek-v4.1-flash-1214:tee', 'top_provider.max_completion_tokens', 393216, 65536)
+   ('google/gemma-3-4b-it', 'top_provider.max_completion_tokens', 117964, 16384)
+   ('meta-llama/llama-3.1-8b-instruct', 'top_provider.max_completion_tokens', 117964, 16384)
+   ('meta/muse-ember', 'top_provider.is_moderated', True, False)
+   ('meta/muse-ember', 'top_provider.max_completion_tokens', 943718, 524288)
+   ('qwen/qwen3.5-35b-a3b', 'top_provider.max_completion_tokens', 235929, 81920)
+   ('tencent/hy4-flash', 'top_provider.max_completion_tokens', 65536, 471859)
+   ('tencent/hy4-flash', 'top_provider.context_length', 1048576, 524288)
+   ('z-ai/glm-5.3:free', 'expiration_date', '2027-01-07', None)
+   ('~deepseek/deepseek-flash-latest:tee', 'top_provider.max_completion_tokens', 393216, 65536)
+   ('~z-ai/glm-latest:free', 'expiration_date', '2027-01-07', None)
+NEW scaledown/toolcall-fast | name: ScaleDown: Toolcall Fast | created: 2026-12-15 17:48 UTC | $ 0.00000004 0 | ctx 100000 | ow False
+NEW tencent/hy4.1-flash | name: Tencent: Hy4.1 flash | created: 2026-12-24 04:01 UTC | $ 0.000000035 0.0000001405 | ctx 1048576 | ow True
