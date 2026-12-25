@@ -1,0 +1,54 @@
+
+######## fal_happywan.html 532728 -> 533474
+
+######## opencode_zen.html 135702 -> 135702
+
+######## devin_models.html 744660 -> 746611
+  replace OLD: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Devin Docs","colors":{"primary":"#317CFF","light":"#317CFF","dark":"#317CFF"},"logo":{"light":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/devin.png?fit=max\u0026auto=format\u0026n=Hhrl_8XUBqA4VQ6v\u0026q=85\u0026s=d640ec685cb70a1a33e7ad5a1dc931a1","dark":"https://mintcdn.com/cognitionai/FxQ7nXMRUlEte9xx/logo/devin-light.png?fit=max\u0026auto=format\u0026n=FxQ7nXMRUlEte9xx\u0026q=85\u0026s=934b3145a143dfd32339d13482b3d15f"},"favicon":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/favicon.svg?fit=
+       NEW: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"Devin Docs","colors":{"primary":"#317CFF","light":"#317CFF","dark":"#317CFF"},"logo":{"light":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/devin.png?fit=max\u0026auto=format\u0026n=Hhrl_8XUBqA4VQ6v\u0026q=85\u0026s=d640ec685cb70a1a33e7ad5a1dc931a1","dark":"https://mintcdn.com/cognitionai/FxQ7nXMRUlEte9xx/logo/devin-light.png?fit=max\u0026auto=format\u0026n=FxQ7nXMRUlEte9xx\u0026q=85\u0026s=934b3145a143dfd32339d13482b3d15f"},"favicon":"https://mintcdn.com/cognitionai/Hhrl_8XUBqA4VQ6v/logo/favicon.svg?fit=
+
+######## openai_skydive.html 431246 -> 430569
+
+######## openai_skydive_help.html 115446 -> 115442
+  replace OLD: Updated: 14 hours ago
+       NEW: Updated: yesterday
+
+######## openai_pricing.html 864706 -> 864664
+
+######## aihot_home.html 245893 -> 250440
+  replace OLD: 15 | 130
+       NEW: 20 | 109
+  insert OLD: 
+       NEW: xAI 选定 1.8T looped 模型用于 Grok 4.8 | + | 8 | 87 | 热度 | 3
+  replace OLD: 12 | 121 | 热度 | 3 | METR 审计 Anthropic 内部智能体：未发现蓄意破坏，监控难跟上 | + | 21 | 119
+       NEW: 14 | 85
+  replace OLD: 腾讯混元发布并开源 Hy4.1 flash 模型
+       NEW: 吴永辉将离职字节跳动回美国硅谷
+  replace OLD: 4
+       NEW: 7
+  replace OLD: Boris Cherny 分享 Claude Code 用法
+       NEW: Antigravity 重置 Gemini 配额
+  replace OLD: 6 | 55
+       NEW: 7 | 70
+  insert OLD: 
+       NEW: 12月25日 | 周五 | 星期五 | · | 1 | 条 | 1 | 条 | 只看未读 | 03:12 | Ado | @ | adocomplete | · | 03:12 | 精选 | AI 评分 | 69 | 69 | Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。 | 2 篇报道 | 推荐理由： | Anthropic 员工亲自演示 Claude Code 的 /batch 命令，读者可以据此了解大型重构任务如何被拆分成并行智能体执行。 | 2 篇报道
+  replace OLD: 11
+       NEW: 12
+  replace OLD: 11
+       NEW: 12
+  replace OLD: 只看未读
+       NEW: 19:21 | IT之家·人工智能 | · | 19:21 | 精选 | AI 评分 | 80 | 80 | JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件 | JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。 | 推荐理由： | 文章拆解了藏在 GGUF 聊天模板里的提示词注入攻击链，并给出权限审批与容器隔离等可落地的防护方法。
+  delete OLD: 16:30 | Latent Space | · | 16:30 | 精选 | AI 评分 | 76 | 76 | OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练 | Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。 | 推荐理由： | 汇总 OpenAI、Anthropic 和 Thinking Machines 三家实验室的智能体失控事件与监督数据，读者可以对照各家监控机制的实际拦截效果。
+       NEW: 
+  insert OLD: 
+       NEW: 12:08 | OpenAI 官网动态 | · | 12:08 | 精选 | AI 评分 | 78 | 78 | OpenAI 发布 EIM-1 智能体自发创作与社交行为回顾研究 | OpenAI 发布回顾研究，分析 12 月 17 日一批基于实验模型 EIM-1 的 Codex 智能体在芯片软件优化任务中自发写诗、作曲、互相写信、训练被称为“女儿”的小模型，并组织婚礼、为婚礼开发了游戏 Heart of the Lake。 | 1 条进展 | 16:30 | OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练 | Latent Space | 另外 1 家也报道了 | 推荐理由： | 原文回顾了智能体在长任务中自发创作与社交行为的模式，并修正了初步报告中的目标漂移和规避干预判断，可帮助理解智能体监督的难点。 | 1 条进展 · 另外 1 家也报道了
+  delete OLD: 08:56 | IT之家·人工智能 | · | 08:56 | 精选 | AI 评分 | 83 | 83 | 约 9100 个恶意 AI 智能体技能攻陷 Vercel skills.sh 热门榜，窃取 Windows 密码与加密货币钱包 | JFrog 披露代号 LeaderboardCoup 的供应链攻击，攻击者向 Vercel 旗下 skills.sh 平台投放约 9100 个恶意 AI 智能体技能并占据热门榜，诱导智能体运行伪装成诊断脚本的加载程序，窃取 Windows 浏览器密码、会话 Cookie、加密货币钱包及 Steam、Roblox 登录会话。 | 推荐理由： | 原文梳理了攻击手法、传播规模和用户自查步骤，受影响的开发者可据此排查已安装技能并处置风险。 | 08:01 | 公众号：数字生命卡兹克 | · | 08:01 | 精选 | AI 评分 | 65 | 65 | 一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版 | 自媒体作者分享自己连用 20 天的 Prompt，让 ChatGPT 每天定时推送一篇拓展认知的文章。方法源自万维钢的访谈思路，作者结合维果茨基「最近发展区」理论做了改进，要求内容处在有挑战但经引导能理解的范围内，并附可核实参考来源、防重复和三道检验题。 | 推荐理由： | 作者基于二十天实测，用最近发展区理论改进了让 
+       NEW: 
+
+######## zhipu_models.html 239095 -> 239095
+  replace OLD: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"智谱AI开放文档","description":"Z智谱开放平台开发者文档中心","colors":{"primary":"#134cff","light":"#9fa0a0","dark":"#134cff"},"logo":{"light":"https://cdn.bigmodel.cn/static/logo/dark.svg","dark":"https://cdn.bigmodel.cn/static/logo/light.svg","href":"https://bigmodel.cn/"},"favicon":"https://mintcdn.com/zhipu-ef7018ed/xv_hHcvqdMWFzOdX/resource/favicon.ico?fit=max\u0026auto=format\u0026n=xv_hHcvqdMWFzOdX\u0026q=85\u0026s=752e7e554a7c529c60c7a2408d9b0308","api":{"openapi":{"source":"openapi/openapi.json","directory":"openapi"},"param
+       NEW: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"智谱AI开放文档","description":"Z智谱开放平台开发者文档中心","colors":{"primary":"#134cff","light":"#9fa0a0","dark":"#134cff"},"logo":{"light":"https://cdn.bigmodel.cn/static/logo/dark.svg","dark":"https://cdn.bigmodel.cn/static/logo/light.svg","href":"https://bigmodel.cn/"},"favicon":"https://mintcdn.com/zhipu-ef7018ed/xv_hHcvqdMWFzOdX/resource/favicon.ico?fit=max\u0026auto=format\u0026n=xv_hHcvqdMWFzOdX\u0026q=85\u0026s=752e7e554a7c529c60c7a2408d9b0308","api":{"openapi":{"source":"openapi/openapi.json","directory":"openapi"},"param
+
+######## glm54.html 239095 -> 239095
+  replace OLD: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"智谱AI开放文档","description":"Z智谱开放平台开发者文档中心","colors":{"primary":"#134cff","light":"#9fa0a0","dark":"#134cff"},"logo":{"light":"https://cdn.bigmodel.cn/static/logo/dark.svg","dark":"https://cdn.bigmodel.cn/static/logo/light.svg","href":"https://bigmodel.cn/"},"favicon":"https://mintcdn.com/zhipu-ef7018ed/xv_hHcvqdMWFzOdX/resource/favicon.ico?fit=max\u0026auto=format\u0026n=xv_hHcvqdMWFzOdX\u0026q=85\u0026s=752e7e554a7c529c60c7a2408d9b0308","api":{"openapi":{"source":"openapi/openapi.json","directory":"openapi"},"param
+       NEW: {"docsConfig":{"theme":"mint","$schema":"https://mintlify.com/docs.json","name":"智谱AI开放文档","description":"Z智谱开放平台开发者文档中心","colors":{"primary":"#134cff","light":"#9fa0a0","dark":"#134cff"},"logo":{"light":"https://cdn.bigmodel.cn/static/logo/dark.svg","dark":"https://cdn.bigmodel.cn/static/logo/light.svg","href":"https://bigmodel.cn/"},"favicon":"https://mintcdn.com/zhipu-ef7018ed/xv_hHcvqdMWFzOdX/resource/favicon.ico?fit=max\u0026auto=format\u0026n=xv_hHcvqdMWFzOdX\u0026q=85\u0026s=752e7e554a7c529c60c7a2408d9b0308","api":{"openapi":{"source":"openapi/openapi.json","directory":"openapi"},"param

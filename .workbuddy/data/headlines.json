@@ -108,5 +108,6 @@
  "106": "OpenRouter 480 仅 :tee +1、15 行调价：v4.1-flash 输入 +160%；HF +129,825、Hy4 五仓齐跌",
  "107": "OpenRouter 488 进 8（:tee +4）、11 行调价 1214 输出 −23.3%；HF +70,479、GGUF 首次 −72,757",
  "108": "OpenRouter 免费池首次换人、HF +109,891；火山 Seedance 2.6 flash 限时 8 折",
- "109": "腾讯混元 Hy4.1 flash 发布并开源，WorkBuddy 首发接入限时免费至 2027-01-31"
+ "109": "腾讯混元 Hy4.1 flash 发布并开源，WorkBuddy 首发接入限时免费至 2027-01-31",
+ "110": "OpenRouter 出 inkling-small 降至 489；智谱 GLM-5.4 开放权重与 Devin 同步上线"
 }

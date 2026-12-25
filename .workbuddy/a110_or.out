@@ -1,0 +1,58 @@
+110 490 110 489 in 0 out 1 keep 489
+IN: []
+OUT: ['thinkingmachines/inkling-small']
+110 zero: 18 | :free: 14 | prompt0: 18 | :batch: 94 | :tee: 21
+110 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'particle-ai/particle-1:free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+110 zero: 18 | :free: 14 | prompt0: 18 | :batch: 94 | :tee: 21
+110 zero list: ['google/gemma-4-26b-a4b-it:free', 'google/gemma-4-31b-it:free', 'google/lyria-3-clip-preview', 'google/lyria-3-pro-preview', 'google/lyria-4', 'liquid/lfm-3-1.7b:free', 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'openrouter/free', 'particle-ai/particle-1:free', 'prime-intellect/intellect-4:free', 'recursive/flint-v1.1:free', 'scaledown/toolcall:free', 'z-ai/glm-5.3:free', '~recursive/flint-latest:free', '~z-ai/glm-latest:free']
+zero diff in/out: [] []
+free diff in/out: [] []
+
+PRICING CHANGED: 11
+  amazon/ergo-1.0:batch
+     completion: '0.000001466' -> '0.000001366' (-6.8%)
+     prompt: '0.000000485' -> '0.0000005' (+3.1%)
+  deepseek/deepseek-v4-pro
+     completion: '0.0000015016' -> '0.0000015069' (+0.4%)
+  deepseek/deepseek-v4.1-flash-1214
+     completion: '0.0000001' -> '0.00000012' (+20.0%)
+     input_cache_read: '0.000000018' -> '0.00000009' (+400.0%)
+     prompt: '0.00000002' -> '0.00000001' (-50.0%)
+  deepseek/deepseek-v4.1-flash-1214:batch
+     completion: '0.000000133' -> '0.00000015' (+12.8%)
+     prompt: '0.000000035' -> '0.000000025' (-28.6%)
+  google/gemma-4-26b-a4b-it
+     completion: '0.000000225' -> '0.00000019125' (-15.0%)
+     input_cache_read: '0.0000000375' -> '0.000000031875' (-15.0%)
+     prompt: '0.000000075' -> '0.00000006375' (-15.0%)
+  google/gemma-4-31b-it
+     completion: '0.0000004' -> '0.000000115' (-71.2%)
+     input_cache_read: None -> '0.000000034'
+     prompt: '0.0000002' -> '0.000000069' (-65.5%)
+  moonshotai/kimi-k3:tee
+     completion: '0.0000095' -> '0.000012' (+26.3%)
+     input_cache_read: '0.000000140045' -> '0.00000017411' (+24.3%)
+     prompt: '0.00000185' -> '0.0000023' (+24.3%)
+  sakana/fugu-max
+     web_search: '0.01' -> '0.007' (-30.0%)
+  z-ai/glm-5.3
+     completion: '0.000001554' -> '0.000002' (+28.7%)
+     input_cache_read: '0.0000000765' -> '0' (-100.0%)
+     prompt: '0.0000000774' -> '0.00000045' (+481.4%)
+  ~deepseek/deepseek-flash-latest
+     completion: '0.0000001' -> '0.00000012' (+20.0%)
+     input_cache_read: '0.000000018' -> '0.00000009' (+400.0%)
+     prompt: '0.00000002' -> '0.00000001' (-50.0%)
+  ~moonshotai/kimi-latest:tee
+     completion: '0.0000095' -> '0.000012' (+26.3%)
+     input_cache_read: '0.000000140045' -> '0.00000017411' (+24.3%)
+     prompt: '0.00000185' -> '0.0000023' (+24.3%)
+numeric rows: 11 field-only rows: 0
+
+OTHER FIELD CHANGES: 6
+   ('anthropic/claude-fable-5.2', 'top_provider.is_moderated', True, False)
+   ('deepseek/deepseek-v4.1-flash-1214', 'top_provider.max_completion_tokens', 943718, 262144)
+   ('minimax/minimax-m4', 'top_provider.max_completion_tokens', 943718, 524288)
+   ('minimax/minimax-m4', 'top_provider.context_length', 1048576, 1000000)
+   ('~anthropic/claude-fable-latest', 'top_provider.is_moderated', True, False)
+   ('~deepseek/deepseek-flash-latest', 'top_provider.max_completion_tokens', 943718, 262144)

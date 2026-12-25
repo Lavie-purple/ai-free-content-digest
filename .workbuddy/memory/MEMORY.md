@@ -162,3 +162,10 @@
   **顺序仍是 ledger 之后 `再` extract**：4.2 改名 3 行未回写总账时 CSV 多 3 条重键（`TOTAL 300 / LEDGERONLY 145`），
   回写后 `297 / 142` · **`q1NN` 的 headlines 断言非幂等**（重跑 assert，quick 段幂等）·
   **4.1 补入行色标用 🟢**（🟠 会被 `classify()` 判 `switch`）。
+- **110**（避坑 471–474）：**`expiration_date` 到期次日出目录：只照抄字段、不反推因果、同族按完整 `id` 比对**（`thinkingmachines/inkling-small` `2026-12-24` → 12/25 全量 489 已无该 id）·
+  **同抓次两次读数差 `191,354` 且关键词复现 → 只写「第几份读到」，读到过期 `expiresAt` 不写「活动恢复」**（Runway）·
+  **权重仓 / API 目录 / 下游平台三处分开写，不互证「免费」**（GLM-5.4：HF 权重 + OpenRouter 付费 + Devin 付费）·
+  **新条目首记先分官方仓 / 同组织仓 / 社区仓，并写列表与详情 `likes` 三口径差**（GLM-5.4 详情 797 / `?author=zai` 790 / trending 724）。
+  **工程**：**全局「已过/距今 N 天」「第 N 天/期/次复核」推进必须放在 R41/R42 整行替换之后**（放前面会被 109 原行覆盖回旧值，整表计数器停上期）·
+  R41/R42 行内计数器写 109 原值、交给全局 bump；手改过的计数（含 `CELL3` 里的 `第 3 期`）要回落；**改过 4.2 行后先 `git checkout -- 常驻权益总账.md` 回 109 基线再重跑 `ledger110.py`**（pass1 md → ledger → extract → `--final`）·
+  `q1NN.py` 的 `headlines.json` 断言非幂等，重跑先还原 `quick_items.csv` + `headlines.json` · 4.1 导语「结构改写 N 行」列举项数须与 `S41_SUB` 一致。
