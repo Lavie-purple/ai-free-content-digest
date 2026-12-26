@@ -169,3 +169,12 @@
   **工程**：**全局「已过/距今 N 天」「第 N 天/期/次复核」推进必须放在 R41/R42 整行替换之后**（放前面会被 109 原行覆盖回旧值，整表计数器停上期）·
   R41/R42 行内计数器写 109 原值、交给全局 bump；手改过的计数（含 `CELL3` 里的 `第 3 期`）要回落；**改过 4.2 行后先 `git checkout -- 常驻权益总账.md` 回 109 基线再重跑 `ledger110.py`**（pass1 md → ledger → extract → `--final`）·
   `q1NN.py` 的 `headlines.json` 断言非幂等，重跑先还原 `quick_items.csv` + `headlines.json` · 4.1 导语「结构改写 N 行」列举项数须与 `S41_SUB` 一致。
+- **111**（避坑 475–478）：**半截响应整次作废，哪怕同站另一页恢复完整**（Runway `pricing` 两读 `1,196,167`/`1,041,312` 都未到 `</html>`；`runway_news` `1,026,927` 完整恢复也不互证横幅）·
+  **后缀变体（`:tee`/`:batch`）进目录不算免费池增量**（`hy4.1-flash:tee` 进目录，全量 489→491、`:tee` 21→22、`is_open_weight` 193→194 同动，`:free 14`/零价 18 diff 仍空）·
+  **同域不同路径分开记**（`antigravity.google/pricing` 344,110→0，同域首页 `ag_home` 恢复 217,905，但首页无定价表）·
+  **详情 / `?author=` 列表 / trending 三口径差写出来、不配平**（Dory 差 27,402/32；Muse 1,972/1,934/1,939；Qwen4 552,260 vs 536,454）。
+  **工程**：**4.2 改行名（数字在 `key()` 前 40 字内）会让总账与 md 键不一致 → extract 多出重复行**（`300` / D=235）；顺序必须是 pass1 → `ledger111` 先同步总账（`key()` 前 40 字匹配，改名 2 行：OpenRouter 489→491、Ling 5→4）→ extract（298/142）→ `--final`；改名后要**再跑一次 extract + final** ·
+  **4.1 整行替换文本里的「第 `N` 天/期/次复核」写 110 值让全局 bump 推**；`节` 不被 bump（`第一章第 3 节` 只有引用错才手改，本期改正为 `第三章第 1 节`）·
+  `q111.py` 的 `headlines.json` 断言与新增行 `assert` 非幂等：先 `git checkout -- quick_items.csv headlines.json` 或放宽为 `len in (150,151)` + 已存在则跳过 ·
+  4.2 行 9（AutoClaw 小红书）110 期已是修正值，4.1 行 52 仍是 107 旧值 → 两处同源计数必须同批对齐（M11W8 第 12 天 / M11W9 第 10 天 / M11W5 第 35 期 / 十五期同值）·
+  `headlines.json` 标题 ≤80 字（首版 86 字被 assert 拦）。
