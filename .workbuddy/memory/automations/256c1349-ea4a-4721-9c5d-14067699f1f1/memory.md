@@ -3940,3 +3940,20 @@ commit `be94ad8` → push `1040635..be94ad8`；**`sleep 100` 时线上仍是 `08
 - 守卫：build_site.sh 三守卫 ALL GREEN；check_tables 7 表 ALL GREEN；check_deadlines --today 2026-12-25 一致；check_frozen 高危 0 / 引用 26 / 对账 449；check_site_freshness ALL GREEN；lint_table --strict R1 45 处（≤109 期 46；R2/R3/R4 全 0）。
 - 坑：① 全局天数/期数 bump 必须放在 R41/R42 整行替换之后（放前面被 109 原行覆盖，40+ 行计数器停上期；重跑修正为 86/80/71 等）；R41/R42 行内计数器写 109 原值由 bump 统一推进（手改 5 处 + CELL3 Dory 第3期需回落）；② 改 4.2 行后先 `git checkout -- 常驻权益总账.md` 再重跑 ledger110.py（pass1 md → ledger → extract → --final）；③ q110.py headlines 断言非幂等，重跑前还原 quick_items.csv + headlines.json；④ 4.1 导语「结构改写 12 行」列举不能多列 Hy4.1 flash 行。
 - **111 强制动作 12 条**（见 FOOT，要点）：inkling-small 出池后第 1 期（489 / 同门 / 五格）；同抓次 11 行变动第 1 期；glm-5.4 在 OpenRouter/Devin/AIHOT 第 1 期；GLM-5.4 权重仓第 2 期；HF 回补第 14 期（+59,734）；Qwen4 GGUF 136,968,432 / 83.96×；Dory2.0 第 4 期；Hy4.1 flash 第 3 天；AIHOT 57/¥808 第 1 期；freellm 523/305/31/445；Runway/Runware/fal/OpenCode/Qoder；Antigravity/ag_home/Astra/Devin/MiniMax/AutoClaw/Skydive/火山 + 长期缺口。
+
+## 第 112 期 · 2026-12-27（窗口 12/26 20:50 → 12/27 22:15，整 25h25m）
+
+- **头条**：OpenRouter 全量 `491→496`（进 7 / 出 2 / 留 489），**进 7 出 2 全是 `:tee`**（进 deepseek-v3.2 / muse-glimmer-1.5 / mistral-nemo / gpt-oss-120b / qwen3-30b-a3b-instruct-2507 / qwen3-coder-next / qwen3-vl-30b-a3b-instruct；出 kimi-k3:tee、~kimi-latest:tee）；五格 `17/14/18/94/27` 仅 `:tee 22→27`，零价 18 与 `:free 14` 逐条不变；同抓次 `pricing` 14 行变动（13 数字+1 仅字段）+14 处非价格字段：`tencent/hy4.1-flash:tee` 三项 +300.0%、`z-ai/glm-5.1` 输入 +101.9%/输出 +104.2%、`amazon/ergo-1.0:tee` 三项约 +90%、`kimi-k3.1-pro:tee` 三项 −32.5%、`qwen3.8-27b` 输入 −33.3%；`alias 30→29`、`is_open_weight 194→200`。
+- **其他读数**：HF 27 单位 `4,547,563→4,559,374`（+11,811，11 涨 15 跌 1 平）；Qwen4 GGUF `146,885,480`（+2,294,504）/ unsloth 46,486,217 / 81.91×；Hy4 全族 53,384（−651）；ERNIE Preview 38,145（−624）；Dory2.0-4B 第 5 期 132,676/769；Hy4.1 flash 第 4 天 10,228/478；GLM-5.4 第 3 期 38,763/1,129；Muse Glimmer 1.5 83,905/2,107；AIHOT 57/¥808（0）/页 196,757，新增「36 项能通过 API 调用」；freellm `527/265/31/454`；Runway 第一份恢复完整 1,510,266；Antigravity /pricing 恢复 200（294,885）；aa_home 归零、runway_news 再归零、glm54 200 空体。
+- **表体**：4.1 `76→76`（补入 0）；4.2 `80→80`（补入 0）；总账 `222→222`；CSV `298→298`；quick `151`；headlines 112 条。纠错 4 条、避坑 479–482。
+- **注**：112 期产物已建完并通过守卫，但当时未 commit/push、未写记忆 —— 本轮（12/28）开工前已补 commit `adcb319` 并 push。
+
+## 第 113 期 · 2026-12-28（窗口 12/27 22:15 → 12/28 20:10，整 21h55m）
+
+- **头条**：`AIHOT` 羊毛页 `57 → 54` 项 / `¥808 → ¥703`（`Offer` 8 出 5 进：5 进全为改名同卡、真实下架 3 张 `Fortytwo` / `MOSS-MOVA-1.1` / `WorkBuddy Hy4 flash`）；`OpenRouter` 全量 `496 → 496`（进 0 / 出 0，五格 `17/14/18/94/27` 全平，`zero/free diff` 均空），同抓次 `9` 行 `pricing` 变动（`ling-3.1-flash` 三项 `+433.3%`、`nemotron-3.5-lightning` 输入 `+100%`、`1214:batch` 输入/输出 `+20.0%/+24.3%`、`qwen3.8-27b` 缓存 `+195%`、`muse-glimmer-1.5` 上下文回弹 `1,048,576` / 输出 `943,718`）。
+- **HF**：27 单位 `4,559,374 → 4,559,403`（+29，仅 `LongCat-2.0` 1,867→1,896）；likes `36,660 → 36,938`（+278，13 涨 13 平 1 跌 `ERNIE-Preview` 413→412）；Qwen4 GGUF `146,988,594` / unsloth 46,486,217 / 81.89×；Dory2.0 第 7 期三仓 132,676 / 906（+137）；GLM-5.4 三仓 38,763 / 1,285（+156）；Hy4.1 flash 两仓 6,320/489、3,908/52（+63）。
+- **站点**：ag_pricing `296,305`（+1,420、md5 ae014e97）；`ag_home` 归零；`glm54.html` 恢复 239,095；`volcengine` 双份 1,955,947（−41,603，时间戳 `2026.12.28 19:23:35`）；`Runway` 两份 pricing 均 1,510,266（md5 661c1741）；`anthropic_news` +43（日期 December 28, 2026）。
+- **表体**：4.1 `76→76`（补入 0）；4.2 `80→80`（补入 0，改名 0）；总账 `222→222`；CSV `298→298`（A45+B9+C9+D233+E2）；quick `151`；headlines 113 条。纠错 4 条、避坑 483–486。
+- **纠偏**：112 期 4.1 天数整列错位（已过 +1 / 距今 −1）→ `fix113_days.py` 按基准日 12/28 全表重算并同步正文 / CH7 / 脚注 / 纠错条目（12/31 六行 → 距今 3 天、1/31 → 34 天、fal → 已过 7 天、Hy4.1 限免 → 第 5 天）；ERNIE 行残留 `491` → `496`。
+- **脚本**：`fetch113.sh` / `a113_*.py` / `rowtools113.py` / `gen113_rows.py` / `b113_rows.py` / `b113_text_a.py` / `b113_text_b.py` / `build113.py` / `fix113_days.py` / `ledger113.py` / `q113.py`。守卫全绿（build_site 三守卫 ALL GREEN；check_deadlines 298 一致；check_frozen 高危 0；lint R1 47 处，存量）。
+- **坑**：① `gen` 里 `set_row` 的 `name=` 必须放最后；② 覆盖行天数按日期手算、不能「上期 +1」直接推（112 的错位因此延续）；③ `fix113_days.py` 改的是 md 本身，改完只重跑 `extract_deadlines.py` + `build_site.sh`，别再跑 `build113.py --final`（会覆盖回旧值）。
