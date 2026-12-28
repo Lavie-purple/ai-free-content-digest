@@ -3,7 +3,7 @@
 > 本文件由 `.workbuddy/build_index.py` **自动生成，请勿手工编辑**。
 > 重建：`python .workbuddy/build_index.py`
 
-共 **111 期**（2026-09-14 ~ 2026-12-26），Markdown 合计 **13756114 B ≈ 13434 KB**。
+共 **112 期**（2026-09-14 ~ 2026-12-27），Markdown 合计 **13938527 B ≈ 13612 KB**。
 
 **站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **151 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
 
@@ -122,6 +122,7 @@
 | **109** | 2026-12-24 | 腾讯混元 Hy4.1 flash 发布并开源，WorkBuddy 首发接入限时免费至 2027-01-31 | 183,165 B | 15 | 374529 B | — |
 | **110** | 2026-12-25 | OpenRouter 出 inkling-small 降至 489；智谱 GLM-5.4 开放权重与 Devin 同步上线 | 163,472 B | 7 | 343104 B | — |
 | **111** | 2026-12-26 | OpenRouter 491 进 kimi-k3.2-flash 与 hy4.1-flash:tee；Antigravity /pricing 归零 | 170,134 B | 7 | 354620 B | — |
+| **112** | 2026-12-27 | OpenRouter 496 七进二出全为 :tee；Antigravity /pricing 恢复 200 复核成立 | 182,413 B | 7 | 373191 B | — |
 
 ## 台账与结构化数据（内部，不对外展示）
 
