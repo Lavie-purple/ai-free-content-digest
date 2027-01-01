@@ -37,11 +37,11 @@ def pick_default():
     for fn in os.listdir(WS):
         m = re.match(r"^(AI免费内容与权益速递.*?(\d{4})-(\d{2})-(\d{2}))\.md$", fn)
         if m:
-            cands.append((m.group(2) + m.group(3) + m.group(4), fn, int(m.group(3))))
+            cands.append((m.group(2) + m.group(3) + m.group(4), fn, int(m.group(2)), int(m.group(3))))
     if not cands:
         raise SystemExit("工作区里没找到日报 md")
     cands.sort()
-    return os.path.join(WS, cands[-1][1]), cands[-1][2]
+    return os.path.join(WS, cands[-1][1]), cands[-1][2], cands[-1][3]
 
 
 def norm_date(raw, year, month):
@@ -51,12 +51,12 @@ def norm_date(raw, year, month):
         m = re.search(r"(\d{1,2})\s*月", t) or re.search(r"(\d{1,2})/", t)
         if m:
             mm = int(m.group(1))
-            yy = year + (1 if mm < month - 6 else 0)
+            yy = year + 1 if mm < month - 6 else (year - 1 if mm > month + 6 else year)
             return "%04d-%02d-%02d" % (yy, mm, calendar.monthrange(yy, mm)[1])
     ms = re.findall(r"(\d{1,2})/(\d{1,2})", t)
     if ms:
         mm, dd = int(ms[-1][0]), int(ms[-1][1])   # 区间取最后一个日期为截止
-        yy = year + (1 if mm < month - 6 else 0)
+        yy = year + 1 if mm < month - 6 else (year - 1 if mm > month + 6 else year)
         try:
             return "%04d-%02d-%02d" % (yy, mm, dd)
         except ValueError:
@@ -96,8 +96,7 @@ def main():
         m = re.search(r"(\d{4})-(\d{2})", os.path.basename(src))
         year, month = (int(m.group(1)), int(m.group(2))) if m else (2026, 9)
     else:
-        src, month = pick_default()
-        year = 2026
+        src, year, month = pick_default()
     issue = os.path.basename(src)
     mm = re.search(r"第\s*(\d{3})\s*期", issue)
     issue_no = mm.group(1) if mm else "???"
