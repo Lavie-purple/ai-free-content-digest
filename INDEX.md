@@ -3,7 +3,7 @@
 > 本文件由 `.workbuddy/build_index.py` **自动生成，请勿手工编辑**。
 > 重建：`python .workbuddy/build_index.py`
 
-共 **117 期**（2026-09-14 ~ 2027-01-01），Markdown 合计 **14807066 B ≈ 14460 KB**。
+共 **118 期**（2026-09-14 ~ 2027-01-02），Markdown 合计 **14997636 B ≈ 14646 KB**。
 
 **站点首页**就是这份速查：**[《免费速查》](index.html)**（`index.html` 与 [`quick.html`](quick.html) 同字节）—— **151 条**，一条一行，只写给什么 / 能拿多少 / 到期日 / 门槛。
 
@@ -128,6 +128,7 @@
 | **115** | 2026-12-30 | OpenRouter 491 持平、1214 回原价并启用分时价；fal 改按套餐发免费代次；AIHOT 55 项 / ¥752 | 174,181 B | 5 | 357265 B | — |
 | **116** | 2026-12-31 | OpenRouter 488（出 3 条 12/31 到期）；AIHOT 53 项 / ¥751；OpenCode 新增 crux-alpha-free | 184,653 B | 5 | 373241 B | — |
 | **117** | 2027-01-01 | OpenRouter 489 进 glm-5.4:tee；AIHOT 49 项 / ¥686；OpenCode 删付费 fast 条目、-free 11 条不变 | 187,940 B | 5 | 375090 B | — |
+| **118** | 2027-01-02 | OpenRouter 491 进 river-1-base 与 solar-mini4；AIHOT 48 项 / ¥686；freellm 511/270 | 190,570 B | 5 | 380394 B | — |
 
 ## 台账与结构化数据（内部，不对外展示）
 

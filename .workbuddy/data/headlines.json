@@ -116,5 +116,6 @@
  "114": "OpenRouter 下架 5 条 12/28 到期模型（496→491）并调价 9 行；Dory2.0-4B 开源新增第四仓；AIHOT 54 项全平",
  "115": "OpenRouter 491 持平、1214 回原价并启用分时价；fal 改按套餐发免费代次；AIHOT 55 项 / ¥752",
  "116": "OpenRouter 488（出 3 条 12/31 到期）；AIHOT 53 项 / ¥751；OpenCode 新增 crux-alpha-free",
- "117": "OpenRouter 489 进 glm-5.4:tee；AIHOT 49 项 / ¥686；OpenCode 删付费 fast 条目、-free 11 条不变"
+ "117": "OpenRouter 489 进 glm-5.4:tee；AIHOT 49 项 / ¥686；OpenCode 删付费 fast 条目、-free 11 条不变",
+ "118": "OpenRouter 491 进 river-1-base 与 solar-mini4；AIHOT 48 项 / ¥686；freellm 511/270"
 }
