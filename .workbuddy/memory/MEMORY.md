@@ -101,5 +101,6 @@
   `alias 30→29`、`is_open_weight 194→200`；112 期产物建完未 commit，12/28 已补提交 `adcb319`。
 - **113**：**112 期 `4.1` 天数整列错位**（已过 +1 / 距今 −1，来自 112 双推）→ 113 按基准日全表重算（`fix113_days.py`）并同步正文 / 第七章 / 脚注 / 纠错条目；**带小时短语只进天数、保留小时位**（`Qoder` 15 天 18h 对、`Devin` 19 天 2h8m）；**别把 4.1 的错位当「口径」写进纠错** —— 要按日历重算再改正文。
 - **114–117（跨年）**：`extract_deadlines.py` `norm_date` 已修跨年（`mm < month-6` 才 +1、`mm > month+6` 减 1；无参调用年份从文件名取、不再硬编码 `2026`）→ 跨年后必看「日期区间」上限是否在当年 · `bump()` 会改「第 N 期 / 第 N 天」→ patch 的 old 串写 **bump 之后**文本 · 表格截止列只留一个目标 `d/m`（再写「用至 x/x」会被 `norm_date` 取最后一个）· `verify_web` 的 `None` 红线 → 写「空」 · 新写/改名行别超 200 字（lint R1 看状态列、`**` 与反引号照算）。
+- **118**：**改名行先同步总账再 extract** —— `ledgerNNN` 之前跑 extract 会把改名权益在 4.1/4.2 与总账各计一次（298→299、🟢219→220）；顺序改 **build → ledger → extract → build --final** · 改 4.2 行状态列压 lint 后，**总账同一行要整行替换**（`4.2 ↔ 总账逐字一致` 会差 1 行；ledger 已写过当期 note，重跑会被 old_note 断言挡住，用 `rows_of` 比对脚本补） · `check_frozen` 高危误伤：新模型名前缀撞老库条目（`Uni-Merge-Qwen3.8-27B-…` 撞 `Qwen3.8-27B` 005 期）→ 措辞写「新见」不写「新增」 · UTC→北京换算用正则批量校验（`UTC 时间 + 北京` 13 处，抓出 `22:41:14Z` 误写 1/2） · lint R1 存量 52（117 期 53），本期只压新超长 1 行（MiniMax H3-Image 第二版 216→200 内）。
 - **每期工作流**：读上期脚本（`fetchNNN.sh` → `aNNN_*.py` 抓取 → `bNNN_rows.py` 生成行 → `bNNN_text_a/b.py`
-  正文 → `buildNNN.py` → `ledgerNNN.py` → `qNNN.py` → `build_site.sh` → `present_files` → commit/push）。
+  正文 → `buildNNN.py` → `ledgerNNN.py` → `extract_deadlines.py` → `buildNNN.py --final` → `qNNN.py` → `build_site.sh` → `present_files` → commit/push）。
